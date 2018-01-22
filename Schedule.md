@@ -42,7 +42,7 @@
       [[Lab:Word Index]]
     </td>
     <td width="33%">
-      <sup><sub>:calendar:</sub></sup> 01/29: Drop Deadline
+      <sup><sub>:calendar:</sub></sup> <sub>01/29: Drop Deadline</sub>
     </td>
   </tr>
 
