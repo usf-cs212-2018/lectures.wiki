@@ -1,5 +1,6 @@
 <table width="100%">
 <tbody>
+
   <thead>
     <tr>
       <td>&nbsp;</td>
@@ -8,6 +9,7 @@
       <td>Misc. Notes</td>
     </tr>
   </thead>
+
   <!-- Week 01 //-->
   <tr valign="top">
     <td nowrap><sup>01</sup></td>
@@ -60,7 +62,7 @@
     </td>
   </tr>
 
-<!-- Week 04 -->
+  <!-- Week 04 -->
   <tr valign="top">
     <td nowrap><sup>04</sup></td>
     <td width="33%">
@@ -76,7 +78,7 @@
     </td>
   </tr>
 
-<!-- Week 05 -->
+  <!-- Week 05 -->
   <tr valign="top">
     <td nowrap><sup>05</sup></td>
     <td width="33%">
@@ -91,81 +93,170 @@
     </td>
   </tr>
 
-<!-- Week 0X -->
+  <!-- Week 06 -->
   <tr valign="top">
-    <td nowrap><sup>02</sup></td>
+    <td nowrap><sup>06</sup></td>
     <td width="33%">
-      <sup>0x/xx Tuesday</sup><br/>
+      <sup>02/27 Tuesday</sup><br/>
+      [[Inheritance]]
     </td>
     <td width="33%">
-      <sup>0x/xx Thursday</sup><br/>
+      <sup>03/01 Thursday</sup><br/>
+      [[Exam 1 Review]]<br>
+      [[Lab: Book Sorter]]
     </td>
     <td width="33%">
     </td>
   </tr>
 
-<!-- Week 0X -->
+  <!-- Week 07 -->
   <tr valign="top">
     <td nowrap><sup>02</sup></td>
     <td width="33%">
-      <sup>0x/xx Tuesday</sup><br/>
+      <sup>03/06 Tuesday</sup><br/>
+      :memo: <strong>Exam 1</strong>
     </td>
     <td width="33%">
-      <sup>0x/xx Thursday</sup><br/>
+      <sup>03/08 Thursday</sup><br/>
+      Exam 1 Retake
     </td>
     <td width="33%">
     </td>
   </tr>
 
-<!-- Week 0X -->
+  <!-- Week 08 Spring Break -->
   <tr valign="top">
-    <td nowrap><sup>02</sup></td>
+    <td nowrap><sup>08</sup></td>
+    <td colspan="3" align="center">
+      <sup>03/12 Monday &ndash; 03/16 Friday</sup><br>
+      🌴 <em>No Class &ndash; Spring Break</em> 🌴 
+    </td>
+  </tr>
+
+  <!-- Week 09 -->
+  <tr valign="top">
+    <td nowrap><sup>09</sup></td>
     <td width="33%">
-      <sup>0x/xx Tuesday</sup><br/>
+      <sup>03/20 Tuesday</sup><br/>
+      [[Unit Testing]]<br>
+      [[Logging]]
     </td>
     <td width="33%">
-      <sup>0x/xx Thursday</sup><br/>
+      <sup>03/22 Thursday</sup><br/>
+      [[Lab: Debugging]]
     </td>
     <td width="33%">
     </td>
   </tr>
 
-<!-- Week 0X -->
+  <!-- Week 10 -->
   <tr valign="top">
-    <td nowrap><sup>02</sup></td>
+    <td nowrap><sup>10</sup></td>
     <td width="33%">
-      <sup>0x/xx Tuesday</sup><br/>
+      <sup>03/27 Tuesday</sup><br/>
+      [[Multithreading]]<br>
+      [[Synchronization]]
     </td>
     <td width="33%">
-      <sup>0x/xx Thursday</sup><br/>
+      <sup>03/29 Thursday</sup><br/>
+      [[Synchronization]]<br>
+      [[Lab: Threads]]
     </td>
     <td width="33%">
     </td>
   </tr>
 
-<!-- Week 0X -->
+  <!-- Week 11 -->
   <tr valign="top">
-    <td nowrap><sup>02</sup></td>
+    <td nowrap><sup>11</sup></td>
     <td width="33%">
-      <sup>0x/xx Tuesday</sup><br/>
+      <sup>04/03 Tuesday</sup><br/>
+      [[Work Queues]]<br>
+      [[Lab: Work Queues]]
     </td>
     <td width="33%">
-      <sup>0x/xx Thursday</sup><br/>
+      <sup>04/05 Thursday</sup><br/>
+      ✝️ &nbsp;<em>No Class &ndash; Holy Thursday</em>
     </td>
     <td width="33%">
     </td>
   </tr>
 
-<!-- Week 0X -->
+  <!-- Week 12 -->
   <tr valign="top">
-    <td nowrap><sup>02</sup></td>
+    <td nowrap><sup>12</sup></td>
     <td width="33%">
-      <sup>0x/xx Tuesday</sup><br/>
+      <sup>04/10 Tuesday</sup><br/>
+      [[Multithreading]]
     </td>
     <td width="33%">
-      <sup>0x/xx Thursday</sup><br/>
+      <sup>04/12 Thursday</sup><br/>
+      [[Sockets]]
     </td>
     <td width="33%">
+    </td>
+  </tr>
+
+  <!-- Week 13 -->
+  <tr valign="top">
+    <td nowrap><sup>13</sup></td>
+    <td width="33%">
+      <sup>04/17 Tuesday</sup><br/>
+      [[Servlets]]<br>
+      [[Sessions]]
+    </td>
+    <td width="33%">
+      <sup>04/19 Thursday</sup><br/>
+      [[Lab: Link Parser]]
+    </td>
+    <td width="33%">
+    </td>
+  </tr>
+
+  <!-- Week 14 -->
+  <tr valign="top">
+    <td nowrap><sup>14</sup></td>
+    <td width="33%">
+      <sup>04/24 Tuesday</sup><br/>
+      [[SQL Basics]]<br>
+      [[SQL Joins]]
+    </td>
+    <td width="33%">
+      <sup>04/26 Thursday</sup><br/>
+      [[Exam 2 Review]]
+    </td>
+    <td width="33%">
+    </td>
+  </tr>
+
+  <!-- Week 15 -->
+  <tr valign="top">
+    <td nowrap><sup>15</sup></td>
+    <td width="33%">
+      <sup>05/01 Tuesday</sup><br/>
+      📝  <strong>Exam 2</strong>
+    </td>
+    <td width="33%">
+      <sup>05/03 Thursday</sup><br/>
+      Exam 2 Retake
+    </td>
+    <td width="33%">
+    </td>
+  </tr>
+
+  <!-- Week 16 -->
+  <tr valign="top">
+    <td nowrap><sup>16</sup></td>
+    <td width="33%">
+      <sup>05/08 Tuesday</sup><br/>
+      [[JDBC]]
+    </td>
+    <td width="33%">
+      <sup>05/10 Thursday</sup><br/>
+      [[User Accounts]]
+    </td>
+    <td width="33%">
+      <sup><sub>:calendar:</sub></sup> <sub>5/10: Last day of classes</sub> 
     </td>
   </tr>
 
