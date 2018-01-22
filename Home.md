@@ -1,4 +1,4 @@
-_Under development - check back soon!_
+_Under development - check back after the first day of class._
 
 Welcome to the **CS 212 Software Development Wiki** for section CS 212-01 of Spring 2018.
 
