@@ -159,10 +159,11 @@
     </td>
     <td width="33%">
       <sup>03/29 Thursday</sup><br/>
-      [[Synchronization]]<br>
-      [[Lab: Threads]]
+      ✝️ &nbsp;<em>No Class &ndash; Easter Holiday starts at 4:00pm</em>
     </td>
     <td width="33%">
+      [[Synchronization]] <br>
+      [[Lab: Threads]]
     </td>
   </tr>
 
@@ -171,12 +172,12 @@
     <td nowrap><sup>11</sup></td>
     <td width="33%">
       <sup>04/03 Tuesday</sup><br/>
-      [[Work Queues]]<br>
-      [[Lab: Work Queues]]
+      
     </td>
     <td width="33%">
       <sup>04/05 Thursday</sup><br/>
-      ✝️ &nbsp;<em>No Class &ndash; Holy Thursday</em>
+      [[Work Queues]]<br>
+      [[Lab: Work Queues]]
     </td>
     <td width="33%">
     </td>
@@ -194,6 +195,7 @@
       [[Sockets]]
     </td>
     <td width="33%">
+      <sup><sub>:calendar:</sub></sup> <sub>04/09: Withdraw Deadline</sub>
     </td>
   </tr>
 

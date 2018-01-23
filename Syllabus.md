@@ -53,15 +53,15 @@ Students are still required to read through the entire syllabus below.
 
 #### Office Hours
 
-:calendar: Tuesdays, 3:00pm &ndash; 4:00pm  
-:calendar: Thursdays, 2:00pm &ndash; 3:00pm  
+:calendar: Tuesday 3:00pm &ndash; 4:00pm  
+:calendar: Thursday 2:00pm &ndash; 3:00pm  
 :card_index: *and by appointment*
 
 ### Teacher Assistant
 
 **Priyam Patel**  
 :email: ~~[pjpatel3@dons.usfca.edu](mailto:pjpatel3@dons.usfca.edu)~~ <sup><em>*Use <a href="https://piazza.com/class/jcr3hdn9irz3lm">Piazza</a> instead.</em></sup><br/>
-:spiral_calendar: Friday, 3:00pm &ndash; 4:00pm  
+:spiral_calendar: Friday 3:00pm &ndash; 4:00pm  
 :school: Harney Science Center 530/535
 
 
