@@ -1,20 +1,20 @@
 This guide will walkthrough the steps necessary to install the latest versions of Java and Eclipse on your local system.
 
-## Install Java 9
+## Install Java 8
 
-You need to make sure you have the latest version of **Java Standard Edition (SE) Development Kit 8** (JDK 9) installed on your system. When downloading, keep in mind:
+You need to make sure you have the latest version of **Java Standard Edition (SE) Development Kit 8** (JDK 8) installed on your system. When downloading, keep in mind:
 
-  - Do NOT download Java 7 or 8. We will be using Java 9 in class. There are significant differences between Java 7 and Java 8 (less so between 8 and 9), and the lecture code may not compile on your system. 
+  - Do NOT download Java 7 or 9. We will be using Java 8 in class. There are significant differences between Java 7, 8, and 9, and the lecture code may not compile on your system. 
 
   - Do NOT download Java Enterprise Edition (EE). We will be using the Standard Edition (SE) in class. Java EE is used to create enterprise applications.
 
   - Do NOT download just the Java Runtime Environment (JRE). The Java Development Kit (JDK) includes the JRE, which is necessary to run Java code. The JDK also includes the Java compiler, which we will need in class.
 
-To install JDK 9, go to: 
+To install JDK 8, go to: 
 
   > <http://www.oracle.com/technetwork/java/javase/downloads/index.html> 
 
-Click the JDK download link, accept the license agreement, and download the appropriate file for your system. Run the installer and follow the prompts.
+Find the Java SE 8u161/ 8u162 section and the download link for the JDK, accept the license agreement, and download the appropriate file for your system. Run the installer and follow the prompts.
 
 Once done, open a terminal window and verify the version using `java -version` and `javac -version`. The output will be similar to:
 
@@ -25,21 +25,22 @@ Java(TM) SE Runtime Environment (build 1.8.0_111-b14)
 Java HotSpot(TM) 64-Bit Server VM (build 25.111-b14, mixed mode)
 $ javac -version
 javac 1.8.0_111
+javac 9.0.4
 ```
 
-Note that `$` above indicates the command prompt, and the lines below that are the output.
+Note that `$` above indicates the command prompt, and the lines below that are the output. If you have Java 9 installed on your system, let the instructor know how to set the default to Java 8.
 
 ## Install Eclipse Oxygen
 
-You need to make sure you have the Java 9 version of **Eclipse Oxygen (v4.7.1a) IDE for Java Developers** installed on your system. When downloading, keep in mind:
+You need to make sure you have the latest version of **Eclipse Neon (v4.7.2) IDE for Java Developers** installed on your system. When downloading, keep in mind:
 
-  - Make sure you download Eclipse Oxygen version 4.7.1a, not 4.7.2. We want the version with Java 9 support.
+  - Do NOT download Eclipse Neon (v4.6), Mars (v4.5), or Luna (v4.4) as these will differ in look and feel from what is used in class. 
 
-To install Eclipse Oxygen 4.7.1.a, go to:
+To install Eclipse Oxygen 4.7.2, go to:
 
-  > <http://download.eclipse.org/eclipse/downloads/drops4/R-4.7.1a-201710090410/>
+  > <https://www.eclipse.org/downloads/eclipse-packages//>
 
-Find the "Eclipse SDK" area and click on the appropriate platform link to download the file to your system. 
+Click the "Eclipse IDE for Java Developers" download link and install the downloaded file on your system. 
 
 *Mac Users: I recommend you move the `Eclipse.app` file into your Applications folder.*
 
