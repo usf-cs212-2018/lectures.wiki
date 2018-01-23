@@ -1,1 +1,1 @@
-[[Home]] • [[Calendar]] • [[Canvas]](https://usfca.instructure.com/courses/1575500) • [[Piazza]](https://piazza.com/class/jcr3hdn9irz3lm)
+<div align='center'>[[Home]] • [[Calendar]] • [[Canvas]](https://usfca.instructure.com/courses/1575500) • [[Piazza]](https://piazza.com/class/jcr3hdn9irz3lm)</div>
