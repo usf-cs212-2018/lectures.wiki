@@ -28,11 +28,11 @@ javac 1.8.0_111
 javac 9.0.4
 ```
 
-Note that `$` above indicates the command prompt, and the lines below that are the output. If you have Java 9 installed on your system, let the instructor know how to set the default to Java 8.
+Note that `$` above indicates the command prompt, and the lines below that are the output. If you already have Java 9 installed on your system, let the instructor know how to set the default to Java 8.
 
 ## Install Eclipse Oxygen
 
-You need to make sure you have the latest version of **Eclipse Neon (v4.7.2) IDE for Java Developers** installed on your system. When downloading, keep in mind:
+You need to make sure you have the latest version of **Eclipse Oxygen (v4.7.2) IDE for Java Developers** installed on your system. When downloading, keep in mind:
 
   - Do NOT download Eclipse Neon (v4.6), Mars (v4.5), or Luna (v4.4) as these will differ in look and feel from what is used in class. 
 
@@ -69,3 +69,14 @@ Eclipse is a free, powerful, and configurable IDE. I recommend you spend some ti
   - Change the code formatter ([reference](http://help.eclipse.org/neon/topic/org.eclipse.jdt.doc.user/reference/preferences/java/codestyle/ref-preferences-formatter.htm)). You can set the brace style, where newlines and spaces are used, and fix how Eclipse formats try-with-resources code blocks.
 
 :information_source: *Close projects in Eclipse when you are no longer working on them. This can improve performance.*
+
+## Set up GitHub
+
+Visit [GitHub](https://github.com/) and complete the following:
+
+- Create a free [GitHub account](https://github.com/) using your **@usfca.edu** email (if you do not already have a GitHub account).
+
+- Make sure your Github username is professional, and update your profile with a photo and short bio. If you already have a Github account with an unprofessional name, consider changing it or making a new one to use with this class.
+
+- Request a free [Student Developer Pack](https://education.github.com/pack) for free private repositories and more. (Optional)
+
