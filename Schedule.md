@@ -162,8 +162,6 @@
       ✝️ &nbsp;<em>No Class &ndash; Easter Holiday starts at 4:00pm</em>
     </td>
     <td width="33%">
-      [[Synchronization]] <br>
-      [[Lab: Threads]]
     </td>
   </tr>
 
@@ -171,8 +169,9 @@
   <tr valign="top">
     <td nowrap><sup>11</sup></td>
     <td width="33%">
-      <sup>04/03 Tuesday</sup><br/>
-      
+      <sup>04/03 Tuesday</sup><br>
+      [[Synchronization]] <br>
+      [[Lab: Threads]]
     </td>
     <td width="33%">
       <sup>04/05 Thursday</sup><br/>
