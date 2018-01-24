@@ -69,7 +69,7 @@ Students are still required to read through the entire syllabus below.
 
 Students must have completed **CS 112 Introduction to Computer Science II** with a grade of C or better *before* taking this class.
 
-:warning: Students may not take CS 112 and CS 212 concurrently.
+:warning: _Students may not take CS 112 and CS 212 concurrently._
 
 ### Required Materials
 
