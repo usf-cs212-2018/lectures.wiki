@@ -13,7 +13,7 @@
 
 1. **One-Time Setup:** You need to [[setup Java and Eclipse|Guides: Java and Eclipse Setup]], and [[configure your SSH keys|Guides: Configuring SSH Keys]] begin working on homework. You only need to follow these steps once.
 
-2. **Repository Setup:** The above table contains GitHub Classroom links. Click these to automatically setup a private GitHub repository with the homework template and test code in the `usf-cs212-2017` organization for your homework. Only you, the TAs, and the instructor will have access to this repository. You need to follow this step once per homework.
+2. **Repository Setup:** The above table contains GitHub Classroom links. Click these to automatically setup a private GitHub repository with the homework template and test code in the `usf-cs212-2018` organization for your homework. Only you, the TA, and the instructor will have access to this repository. You need to follow this step once per homework.
 
 3. **Eclipse Setup:** Once your repository is setup, you must [[import the homework into Eclipse|Guides: Importing Eclipse Projects from Github]]. You need to follow this step once per homework.
 
