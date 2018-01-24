@@ -81,4 +81,4 @@ You only need to set the alias once. Every time you login again, the `.bashrc` f
 
 You are essentially submitting your homework every time you commit and push to your homework repository (which you should do *often*). If you are able to successfully run the `homework` script on the CS Lab computers, then you can be assured your homework is properly submitted.
 
-:warning: If you commit to your repository after the deadline, your **submission will be considered late** and will be deducted points according to the [[Homework Late Policy|Syllabus#homework]] in the syllabus.
+:warning: _If you commit to your repository after the deadline, your **submission will be considered late** and will be deducted points according to the [[Homework Late Policy|Syllabus#homework]] in the syllabus._
