@@ -1,10 +1,10 @@
-| Week | Homework       | Due Date  | GitHub Link | Lab Link | 
+| Week | Homework       | Due Date  | GitHub Classroom Link | Lab Link | 
 |:----:|:---------------|:----  |:----:|:----:|
-| 1    | [Argument Map] | Feb 1 | [GC](https://classroom.github.com/a/gTy6SpvX)| [Lab](Lab%3A-Argument-Map) |
-| 2    | [Word Index]   |      |   | 
-| 3    | [HTML Cleaner] |      |   
-| 4    | [JSON Writer]  |      |   | 
-| 5    | *N/A*          |      |   | 
+| 1    | Argument Map | Feb 1 | [GC](https://classroom.github.com/a/gTy6SpvX)| [Jan 25 Lab](Lab%3A-Argument-Map) |
+| 2    | [Word Index]    |      |   | 
+| 3    | [HTML Cleaner]  |      |   
+| 4    | [JSON Writer]   |      |   | 
+| 5    | <sup>*N/A*</sup>|      |   | 
 | 6    | [Book Sorter]  |      |   
 | 7    | *N/A*          |      |   
 | 8    | *Spring Break* |      |   

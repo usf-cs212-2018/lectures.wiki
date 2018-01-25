@@ -111,7 +111,7 @@
 
   <!-- Week 07 -->
   <tr valign="top">
-    <td nowrap><sup>02</sup></td>
+    <td nowrap><sup>07</sup></td>
     <td width="33%">
       <sup>03/06 Tuesday</sup><br/>
       :memo: <strong>Exam 1</strong>
