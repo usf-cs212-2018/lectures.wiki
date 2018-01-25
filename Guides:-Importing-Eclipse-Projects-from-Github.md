@@ -52,7 +52,7 @@ Follow these steps to import an Eclipse project from your Github repository. The
 
     ![](https://usf-cs212-2016.github.io/images/jre-system-library.png)
 
-  - Select "JUnit" to re-add JUnit 5 (if necessary). Make sure "JUnit 5" is selected in the dropdown, **not** JUnit 4 (despite what the pic below shows).
+  - Select "JUnit" to re-add JUnit 4 (if necessary). Make sure "JUnit 4" is selected in the dropdown, **not** JUnit 5 or JUnit 3 (despite what the pic below shows).
 
     ![](https://usf-cs212-2016.github.io/images/junit-library.png)
 
