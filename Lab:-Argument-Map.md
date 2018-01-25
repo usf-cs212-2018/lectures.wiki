@@ -12,7 +12,7 @@ These steps assume you have already created a professional GitHub account to use
 
 3. Click the following GitHub Classroom link to have your homework submission repository automatically setup for you.
 
-  - <https://classroom.github.com/assignment-invitations/3695a97df542bdec592b557811b830f5>
+  - <https://classroom.github.com/a/gTy6SpvX>
 
   :bulb: If you end up with a `-2` at the end of your repository name, something went wrong. Flag down the instructor for help.
 
