@@ -45,7 +45,7 @@ After you have updated your remote Github repository, [[login to a CS lab comput
   /home/public/cs212/homework GitUser HomeworkName
   ```
 
-  Replace `GitUser` with your **GitHub** username and `HomeworkName` with the name of the homework you want to test. For example:
+  Replace `GitUser` with your **GitHub** username (not your USF email name) and `HomeworkName` with the name of the homework you want to test. For example:
 
   ```bash
   /home/public/cs212/homework cbryan2 ArgumentMap
