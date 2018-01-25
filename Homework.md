@@ -1,6 +1,6 @@
-| Week | Homework       | Due Date  | | | 
-|:----:|:---------------|:----  |:----:|:----:|
-| 1    | Argument Map    | Feb 1 | [GC Link](https://classroom.github.com/a/gTy6SpvX)| [Jan 25 Lab](Lab%3A-Argument-Map) |
+| Week | Homework       |   | | Due Date | 
+|:----:|:---------------|:---- : |:----:|:----|
+| 1    | Argument Map    | [GC Link](https://classroom.github.com/a/gTy6SpvX)| [Jan 25 Lab](Lab%3A-Argument-Map) | Feb 1 |
 | 2    | Word Index      |       |   
 | 3    | HTML Cleaner    |       |   
 | 4    | JSON Writer     |       |   
