@@ -20,7 +20,7 @@
     </td>
     <td width="33%">
       <sup>01/25 Thursday</sup><br/>
-      [Survey: File IO](https://usfca.instructure.com/courses/1575500/quizzes/2323004)<br>
+      <a href="https://usfca.instructure.com/courses/1575500/quizzes/2323004">Survey: File IO</a><br>
       <a href="../tree/master/Files%20and%20Exceptions">Files and Exceptions</a><br>
       [[Lab: Argument Map]]<br/>
     </td>
