@@ -1,13 +1,21 @@
-| Week | Homework       | Due   |    |Week  | Homework        | Due |
-|:----:|:---------------|:----  |:--:|:----:|:----------------|:----|
-| 1    | [Argument Map] | Feb 1 |   | 9    | [Log4j Setup]   |     |
-| 2    | [Word Index]   |      |   | 10   | [Read Write Lock]|    |
-| 3    | [HTML Cleaner] |      |   | 11   | [Prime Finder]  |     |
-| 4    | [JSON Writer]  |      |   | 12   | *N/A*	          |     |
-| 5    | *N/A*          |      |   | 13   | [Link Parser]   |     |
-| 6    | [Book Sorter]  |      |   | 14   | *N/A*           |     |
-| 7    | *N/A*          |      |   | 15   | *N/A*           |     |
-| 8    | *Spring Break* |      |   | 16   | *N/A*           |     |
+| Week | Homework       | Due Date  | GitHub Link | Lab Link | 
+|:----:|:---------------|:----  |:----:|:----:|
+| 1    | [Argument Map] | Feb 1 | [GC](https://classroom.github.com/a/gTy6SpvX)| [Lab](Lab%3A-Argument-Map) |
+| 2    | [Word Index]   |      |   | 
+| 3    | [HTML Cleaner] |      |   
+| 4    | [JSON Writer]  |      |   | 
+| 5    | *N/A*          |      |   | 
+| 6    | [Book Sorter]  |      |   
+| 7    | *N/A*          |      |   
+| 8    | *Spring Break* |      |   
+| 9    | [Log4j Setup]  |     |
+| 10   | [Read Write Lock]|    |
+| 11   | [Prime Finder]  |     |
+| 12   | *N/A*	          |     |
+| 13   | [Link Parser]   |     |
+| 14   | *N/A*           |     |
+| 15   | *N/A*           |     |
+| 16   | *N/A*           |     |
 
 ## Homework Setup
 
@@ -45,7 +53,8 @@ After you have updated your remote Github repository, [[login to a CS lab comput
   /home/public/cs212/homework GitUser HomeworkName
   ```
 
-  Replace `GitUser` with your **GitHub** username and `HomeworkName` with the name of the homework you want to test. For example:
+Replace `GitUser` with your **GitHub** username (not your USF email name) and `HomeworkName` with the name of the homework you want to test. For example:
+
 
   ```bash
   /home/public/cs212/homework cbryan2 ArgumentMap
