@@ -1,13 +1,13 @@
 | Week | Homework       | Due   |    |Week  | Homework        | Due |
 |:----:|:---------------|:----  |:--:|:----:|:----------------|:----|
-| 1    | [Argument Map] | Jan 24 |   | 9    | [Log4j Setup]   |     |
-| 2    | [Word Index]     |      |   | 10   | [Read Write Lock]|    |
-| 3    | [HTML Cleaner]   |      |   | 11   | [Prime Finder]  |     |
-| 4    | [JSON Writer]    |      |   | 12   | *N/A*	          |     |
-| 5    | *N/A*            |      |   | 13   | [Link Parser]   |     |
-| 6    | [Book Sorter]    |      |   | 14   | *N/A*           |     |
-| 7    | *N/A*            |      |   | 15   | *N/A*           |     |
-| 8    | *Spring Break*   |      |   | 16   | *N/A*           |     |
+| 1    | [Argument Map] | Feb 1 |   | 9    | [Log4j Setup]   |     |
+| 2    | [Word Index]   |      |   | 10   | [Read Write Lock]|    |
+| 3    | [HTML Cleaner] |      |   | 11   | [Prime Finder]  |     |
+| 4    | [JSON Writer]  |      |   | 12   | *N/A*	          |     |
+| 5    | *N/A*          |      |   | 13   | [Link Parser]   |     |
+| 6    | [Book Sorter]  |      |   | 14   | *N/A*           |     |
+| 7    | *N/A*          |      |   | 15   | *N/A*           |     |
+| 8    | *Spring Break* |      |   | 16   | *N/A*           |     |
 
 ## Homework Setup
 
