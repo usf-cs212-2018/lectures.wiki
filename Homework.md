@@ -1,21 +1,21 @@
-| Week | Homework       | Due Date  | GitHub Classroom Link | Lab Link | 
+| Week | Homework       | Due Date  | | | 
 |:----:|:---------------|:----  |:----:|:----:|
-| 1    | Argument Map | Feb 1 | [GC](https://classroom.github.com/a/gTy6SpvX)| [Jan 25 Lab](Lab%3A-Argument-Map) |
-| 2    | [Word Index]    |      |   | 
-| 3    | [HTML Cleaner]  |      |   
-| 4    | [JSON Writer]   |      |   | 
-| 5    | <sup>*N/A*</sup>|      |   | 
-| 6    | [Book Sorter]  |      |   
-| 7    | *N/A*          |      |   
-| 8    | *Spring Break* |      |   
-| 9    | [Log4j Setup]  |     |
-| 10   | [Read Write Lock]|    |
-| 11   | [Prime Finder]  |     |
-| 12   | *N/A*	          |     |
-| 13   | [Link Parser]   |     |
-| 14   | *N/A*           |     |
-| 15   | *N/A*           |     |
-| 16   | *N/A*           |     |
+| 1    | Argument Map    | Feb 1 | [GC Link](https://classroom.github.com/a/gTy6SpvX)| [Jan 25 Lab](Lab%3A-Argument-Map) |
+| 2    | Word Index      |       |   
+| 3    | HTML Cleaner    |       |   
+| 4    | JSON Writer     |       |   
+| 5    | *N/A*           |       |   
+| 6    | Book Sorter     |       |   
+| 7    | *N/A*           |       |   
+| 8    | *Spring Break*  |       |   
+| 9    | Log4j Setup     |       |
+| 10   | Read Write Lock |       |
+| 11   | Prime Finder    |       |
+| 12   | *N/A*	         |       |
+| 13   | Link Parser     |       |
+| 14   | *N/A*           |       |
+| 15   | *N/A*           |       |
+| 16   | *N/A*           |       |
 
 ## Homework Setup
 
@@ -28,6 +28,8 @@
 At this point, you should have an Eclipse project tied to your homework submission repository with the homework template and test code. 
 
 For each individual homework, you can find additional instructions in the `README.md` file or in the template code itself (look for Javadoc and `// TODO` comments in the code). 
+
+:exclamation: _You will be able to start many of the homeworks during labs (usually held on Thursdays)._
 
 ## Local Testing
 
@@ -87,6 +89,8 @@ Do not forget to replace `username` with your **Github** username before pressin
 You only need to set the alias once. Every time you login again, the `.bashrc` file will re-add that alias for you.
 
 ## Submission
+
+Homeworks are due at 11:59pm on the due date, generally one week after they are assigned.
 
 You are essentially submitting your homework every time you commit and push to your homework repository (which you should do *often*). If you are able to successfully run the `homework` script on the CS Lab computers, then you can be assured your homework is properly submitted.
 
