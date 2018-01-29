@@ -1,10 +1,10 @@
 | Project Specifications                 | Project Guides                          |
 |:---------------------------------------|:----------------------------------------|
-| [[Project 1 Inverted Index|Project 1]] | Setup                                   |
-| [[Project 2 Partial Search|Project 2]] | Testing (Locally and Remotely)          |
-| [[Project 3 Multithreading|Project 3]] | Functionality Checkpoint Testing        |
-| [[Project 4a Web Crawler|Project 4]]   | Design Evaluation                       |
-| [[Project 4b Search Engine|Project 4]] | Final Code Review                       |
+| [[Project 1 Inverted Index]] | Setup                                   |
+| [[Project 2 Partial Search]] | Testing (Locally and Remotely)          |
+| [[Project 3 Multithreading]] | Functionality Checkpoint Testing        |
+| [[Project 4a Web Crawler]]   | Design Evaluation                       |
+| [[Project 4b Search Engine]] | Final Code Review                       |
 
 This class contains 4 projects. Each is split into two components: functionality (evaluated with project checkpoints via automated system tests) and design (evaluated with code reviews). You will first pass the functionality checkpoint and then schedule a code review with me to pass the design component.
 
