@@ -34,8 +34,7 @@
     <td nowrap><sup>02</sup></td>
     <td width="33%">
       <sup>01/30 Tuesday</sup><br/>
-      [[Data Structures]]<br>
-      [[Iteration]]
+      <a href="../tree/master/Data%20Structures">Data Structures &amp; Iteration</a>
     </td>
     <td width="33%">
       <sup>02/01 Thursday</sup><br/>
