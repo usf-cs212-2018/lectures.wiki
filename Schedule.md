@@ -4,8 +4,8 @@
   <thead>
     <tr>
       <td>&nbsp;</td>
-      <td>Tuesday</td>
-      <td>Thursday</td>
+      <td>Tuesday In-Class</td>
+      <td>Thursday In-Class</td>
       <td>Misc. Notes</td>
     </tr>
   </thead>
@@ -38,11 +38,13 @@
     </td>
     <td width="33%">
       <sup>02/01 Thursday</sup><br/>
-      [[Search]]<br>
+      <a href="../tree/master/Files%20and%20Exceptions">Search</a>
+      <br>
       [[Lab:Word Index]]
     </td>
     <td width="33%">
       <sup><sub>:calendar:</sub></sup> <sub>01/29: Drop Deadline</sub>
+      <sup><sub></sub></sup> <sub>02/01: Homework #1 Due</sub>
     </td>
   </tr>
 
