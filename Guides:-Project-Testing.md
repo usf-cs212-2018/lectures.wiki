@@ -31,7 +31,7 @@ On a Mac or Linux system, assuming the `Project` and `Project Tests` Eclipse pro
 -path "../project-tests/html/simple/hello.html" -index hello.json
 ```
 
-If your `project-tests` folder is named something else on your hard drive (such as `Project Tests`), the quotation marks are *very* important since there is a space in the path. Once you have your project up and running (and are working on Project 1), this *should* generate a file `hello.json` in your `Project` Eclipse project (right-click and select "Refresh" if you do not see the file at first).
+If your `project-tests` folder is named something else on your hard drive (such as `Project Tests`), the quotation marks are *very* important since there is a space in the path. Once you have your project set to accept command-line arguments (see [[Project 1: Input|Project-1#Input]]), this *should* generate a file `hello.json` in your `Project` Eclipse project (right-click and select "Refresh" if you do not see the file at first).
 
 On a Windows system, the path separators `/` should be `\` instead.
 
