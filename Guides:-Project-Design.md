@@ -1,4 +1,4 @@
-Each project grade is split into two components: functionality and design. This page details the process for the **design** evaluation of your projects.
+Each project grade is split into two components: functionality and design. This page details the **design evaluation** process of your projects.
 
 We will use **15-20 minute one-on-one code reviews** with either the instructor (Chris) or TA (Priyam) to evaluate your project design. We will be looking for the following when reviewing your code:
 
@@ -15,3 +15,4 @@ To be eligible for code review, you must first pass the functionality for that p
 <div><table><tr><td>
 :hourglass: Each code review is 20 minutes long. If we run out of time to review all of your code, you will have to follow the resubmission process before the remainder of your code will be reviewed. Please address small things before your code review so we can focus on more important matters. Make sure your code follows a style and naming convention, is well documented, and passes all tests locally and remotely.
 </td></tr></table></div>
+
