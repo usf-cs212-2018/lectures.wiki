@@ -14,27 +14,26 @@ Please make sure you have [[setup your folders|Guides: Java and Eclipse Setup#se
 
 You must first setup and import your project repository. This is the repository that will contain your solution code for *all* projects. To start, click the following GitHub Classroom link and accept the assignment:
 
-<https://classroom.github.com/assignment-invitations/186dc6bf18e7eb062be29c25206e904a>
 
-This will create you a repository named something similar to:
+Just like when you start a homework, this will create you a repository named something similar to:
 
 ```
-https://github.com/usf-cs212-2017/project-username
+https://github.com/usf-cs212-2018/project-username
 ```
 
 Replace `username` with your GitHub (not USF/CS) username. If your repository name does not match (for example, it has an extra number at the end), please let the instructor know. 
 
 Assuming your SSH keys are already setup, you want to copy the "Clone with SSH" URI/link in GitHub and then switch to Eclipse.
 
-<details><summary><b>View Screenshot</b></summary><img src="https://usf-cs212-2017.github.io/lectures/project-repository-clone.png"></details>
+**image placeholder**
 
 Under the "File" menu select "Import..." and then in the dialog window that opens up, select "Projects from Git" within the "Git" folder. Click the "Next" button.
 
-<details><summary><b>View Screenshot</b></summary><img src="https://usf-cs212-2017.github.io/lectures/import-projects-from-git.png"></details>
+**image placeholder**
 
 Select "Clone URI" and click the "Next" button. Eclipse will automatically paste the Clone URI you copied from GitHub, so you should not need to change anything. Click the "Next" button.
 
-<details><summary><b>View Screenshot</b></summary><img src="https://usf-cs212-2017.github.io/lectures/import-projects-from-git-uri.png"></details>
+**image placeholder**
  
 When prompted, change the location (if necessary) of where the project will be downloaded. Remember, you want this repository and the test repository (imported next) in the same parent folder. Then, follow the remaining prompts until the project is imported into Eclipse.
 
@@ -42,7 +41,7 @@ When prompted, change the location (if necessary) of where the project will be d
 
 Follow the same steps as above, except for the `Project Test` repository instead. This repository is located at:
 
-<https://github.com/usf-cs212-2017/project-tests>
+**github link placeholder**
 
 You can use the following clone URI:
 
@@ -52,7 +51,7 @@ git@github.com:usf-cs212-2017/project-tests.git
 
 Make sure when you import this repository, that you store it in the same folder as the `Project` repository. When you are done, you should see something like this in Eclipse:
 
-<img src="https://usf-cs212-2017.github.io/lectures/eclipse-project-files.png">
+**image placeholder**
 
 ## Testing Locally
 
