@@ -55,6 +55,14 @@ See the [[project functionality guide|Guides: Project Functionality]] for detail
 <sub>&#42; Both projects 1 and 2 are subject to the [[project cutoff deadline|Syllabus#project-cutoff]].   
 &#42;&#42; The final project requirements are due during your [[final code review|Guides: Final Code Review]].</sub>
 
+## Project Extra Credit
+
+Have you fallen behind, and worried about how the deductions are affecting your final grade? Ask the instructor about extra credit opportunities for your projects!
+
+Extra credit opportunities will often involve creating new unit or system tests for the projects, using new techniques (such as lambda functions) in your projects, or using other third-party packages (such as StringTemplate) in your projects.
+
+You must inquire on Piazza (may be private or anonymous) for extra credit opportunities to be created for different projects, but these opportunities will be opened up to any interested student (even if you have already passed that project). 
+
 ## Time Management
 
 Learning how to manage your time for large projects is a **critical skill** for professional programmers and computer scientists. You should be spending 10 to 20 hours per week coding for this class to be successful. Keep in mind:
