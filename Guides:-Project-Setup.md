@@ -8,7 +8,7 @@ Make sure you have [[setup your folders|Guides: Java and Eclipse Setup#setup-fol
 
 <img src="https://github.com/usf-cs212-2018/lectures/wiki/imgs/folder-setup.png">
 
-:exclamation: _You can put the `CS212` folder where you like on your own system. It doesn't have to be under `/home/Users/[yourname]/Desktop/`._
+:exclamation: _You can put the `CS212` folder where you like on your own system. It doesn't have to be under `/home/Users/yourname/Desktop/`._
 
 ## Import Project Repository
 
