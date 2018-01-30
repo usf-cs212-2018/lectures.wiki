@@ -13,7 +13,7 @@ Make sure you have already followed the [[Project Setup|Guides: Project Setup]] 
 
   2. Open the appropriate test class and run the JUnit tests.
 
-:bulb: *While developing, focus on only 1 test at a time. For example, when working on [[Project 1]] for the first time, focus only on the `IndexTest.OutputTest.test01Hello()` test at first. Once that passes, consider running all of the `IndexTest.OutputTest` tests. Only after you pass those should you worry about running the entire `IndexTest` test class or the `Project1Test.java` test suite.*
+:bulb: *While developing, focus on only 1 test at a time. For example, when you start working on [[Project 1]], first focus only on the `IndexTest.OutputTest.test01Hello()` test at first. Once that passes, consider running all of the `IndexTest.OutputTest` tests. Only after you pass those should you worry about running the entire `IndexTest` test class or the `Project1Test.java` test suite.*
 
   3. If a test fails, you can usually find the output produced by your code in the `Project Tests` project in the `out` subdirectory. You may have to right-click the project and select "Refresh" for the files to become visible.
 
@@ -25,21 +25,18 @@ You can also add your own JUnit test code, but you are advised to place these in
 
 It is possible to run `Driver.java` directly with your own command-line arguments using "Run Configurations" in Eclipse. The tricky part is getting the paths right, since the test files are not in the same project as your code.
 
-On a Mac or Linux system, assuming the `Project` and `Project Tests` Eclipse projects are in the same parent folder, you can add the following command-line arguments:
+On a Mac or Linux system, assuming the `Project` and `Project Tests` Eclipse projects are in the same parent folder (_they should be!_), you can add the following command-line arguments:
 
 ```
--path "../Project Tests/html/simple/hello.html" -index hello.json
+-path "../project-tests/html/simple/hello.html" -index hello.json
 ```
 
-The quotation marks are *very* important since there is a space in the path. This *should* generate a file `hello.json` in your `Project` Eclipse project (right-click and select "Refresh" if you do not see the file at first).
+If your `project-tests` folder is named something else on your hard drive (such as `Project Tests`), the quotation marks are *very* important since there is a space in the path. This *should* generate a file `hello.json` in your `Project` Eclipse project (right-click and select "Refresh" if you do not see the file at first).
 
 On a Windows system, the path separators `/` should be `\` instead.
 
-<details>
-<summary><b>View Screenshots</b></summary>
-<img src="https://usf-cs212-2017.github.io/lectures/project-runconfig-main.png"><br/>
-<img src="https://usf-cs212-2017.github.io/lectures/project-runconfig-args.png">
-</details>
+<img src="https://github.com/usf-cs212-2018/lectures/wiki/imgs/project-runconfig-main.png"><br/>
+<img src="https://github.com/usf-cs212-2018/lectures/wiki/imgs/project-runconfig-args.png">
 
 Testing Remotely
 -------------------------------------------------
@@ -50,10 +47,9 @@ You must test your code remotely before you can earn credit for the functionalit
 
 You must [create a new release](https://help.github.com/articles/creating-releases/) of your project before you can test your code remotely. When creating releases, name your release `v#.#.#` where the first `#` is the project number (`1`, `2`, `3`, or `4`), the second `#` is the number of code reviews you've had, and the last `#` is the number of releases you have created since the last code review.
 
-<details>
-<summary><b>View Examples</b></summary>
+<div><table><tr><td>
 Your first release should be `v1.0.0` because it is for project 1, you have not had any code reviews yet, and you have not had any releases yet. If your code does not pass the tests remotely, then you have to fix your code and re-release your project as `v1.0.1` since you now have 1 prior release. After your first code review, the next release will be `v1.1.0`. The release `v2.3.4` means this release is for project 2, you have had 3 code reviews so far, and this is the 4th release since your last code review.
-</details>
+</td></tr></table></div>
 
 <p>:bulb: *There is no need to delete a release if you get the name wrong. Instead, [edit the release](https://help.github.com/articles/editing-and-deleting-releases/) to have the correct name.*
 
