@@ -13,11 +13,11 @@ Make sure you have already followed the [[Project Setup|Guides: Project Setup]] 
 
   2. Open the appropriate test class and run the JUnit tests.
 
-    :bulb: *While developing, focus on only 1 test at a time. For example, when working on [[Project 1]] for the first time, focus only on the `IndexTest.OutputTest.test01Hello()` test at first. Once that passes, consider running all of the `IndexTest.OutputTest` tests. Only after you pass those should you worry about running the entire `IndexTest` test class or the `Project1Test.java` test suite.*
+:bulb: *While developing, focus on only 1 test at a time. For example, when working on [[Project 1]] for the first time, focus only on the `IndexTest.OutputTest.test01Hello()` test at first. Once that passes, consider running all of the `IndexTest.OutputTest` tests. Only after you pass those should you worry about running the entire `IndexTest` test class or the `Project1Test.java` test suite.*
 
   3. If a test fails, you can usually find the output produced by your code in the `Project Tests` project in the `out` subdirectory. You may have to right-click the project and select "Refresh" for the files to become visible.
 
-    :bulb: *To save space, the tests automatically delete your output files if they match the expected output. Only output files for failing tests will be kept.*
+:bulb: *To save space, the tests automatically delete your output files if they match the expected output. Only output files for failing tests will be kept.*
 
 You can also add your own JUnit test code, but you are advised to place these in your `Project` Eclipse project, and not the `Project Tests` project. You do not have access to commit and push to the test project repository!
 
