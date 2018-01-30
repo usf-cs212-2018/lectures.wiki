@@ -39,4 +39,4 @@ Otherwise, you may resubmit your project for code review as many times as it tak
 
 Setting up Code Review Appointments
 -------------------------------------------------
-The TA (Priyam) will provide instructions on how to sign up for code review after you follow the [[Project Verification|Guides: Project Functionality] steps successfully and pass the functionality checkpoint for that project.
+The TA (Priyam) will provide instructions on how to sign up for code review after you follow the [[Project Verification|Guides: Project Functionality#project-verification]] steps successfully and pass the functionality checkpoint for that project.
