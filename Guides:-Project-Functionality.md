@@ -2,6 +2,8 @@ Each project grade is split into two components: functionality and design. This 
 
 You should only request project verification to earn credit for project functionality (or to sign up for code review) if you are [[passing all of the necessary tests|Guides: Project Testing]] locally and remotely.
 
+❗️ _Note that simply passing tests locally and remotely does not mean you have completed the functionality checkpoint. Your project functionality must be verified by an instructor or TA, as described below._
+
 ### :cinema: [View Sophie's Video Walkthrough (YouTube, 12:46 min)](https://youtu.be/n3159AmZV2M)
 
 Project Verification
