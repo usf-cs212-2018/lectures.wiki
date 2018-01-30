@@ -31,7 +31,7 @@ On a Mac or Linux system, assuming the `Project` and `Project Tests` Eclipse pro
 -path "../project-tests/html/simple/hello.html" -index hello.json
 ```
 
-If your `project-tests` folder is named something else on your hard drive (such as `Project Tests`), the quotation marks are *very* important since there is a space in the path. This *should* generate a file `hello.json` in your `Project` Eclipse project (right-click and select "Refresh" if you do not see the file at first).
+If your `project-tests` folder is named something else on your hard drive (such as `Project Tests`), the quotation marks are *very* important since there is a space in the path. Once you have your project up and running (and are working on Project 1), this *should* generate a file `hello.json` in your `Project` Eclipse project (right-click and select "Refresh" if you do not see the file at first).
 
 On a Windows system, the path separators `/` should be `\` instead.
 
@@ -51,7 +51,7 @@ You must [create a new release](https://help.github.com/articles/creating-releas
 Your first release should be `v1.0.0` because it is for project 1, you have not had any code reviews yet, and you have not had any releases yet. If your code does not pass the tests remotely, then you have to fix your code and re-release your project as `v1.0.1` since you now have 1 prior release. After your first code review, the next release will be `v1.1.0`. The release `v2.3.4` means this release is for project 2, you have had 3 code reviews so far, and this is the 4th release since your last code review.
 </td></tr></table></div>
 
-<p>:bulb: *There is no need to delete a release if you get the name wrong. Instead, [edit the release](https://help.github.com/articles/editing-and-deleting-releases/) to have the correct name.*
+<p>:bulb: _There is no need to delete a release if you get the name wrong. Instead, <a href="https://help.github.com/articles/editing-and-deleting-releases/">edit the release</a> to have the correct name._
 
 :warning: *All releases should have the "This is a pre-release" option checked unless otherwise instructed by the professor. (Your final release for each project will NOT have this option checked.)*
 
@@ -67,7 +67,6 @@ Then, you can run the script as follows:
 
 Replace `GitHubUserName` with your GitHub username (not your USF/CS username), and `v#.#.#` with your release number. The script will output which tests you passed or failed. If all of the tests passed, you are ready for project verification and code review! If not, you can view a detailed report of what went wrong in your home directory.
 
-<details>
-<summary><b>View Example</b></summary>
-Running the command `project sjengle v1.0.0` will fetch the `v1.0.0` release from the `project-sjengle` repository, and run the `Project1Test.java` test suite. It will generate a report file located at `~/cs212-sjengle-project-v1.0.0.txt` with the test results.
-</details>
+<div><table><tr><td>
+Running the command `project chrisbryan v1.0.0` will fetch the `v1.0.0` release from the `project-chrisbryan` repository, and run the `Project1Test.java` test suite. It will generate a report file located at `~/cs212-chrisbryan-project-v1.0.0.txt` with the test results.
+</td></tr></table></div>
