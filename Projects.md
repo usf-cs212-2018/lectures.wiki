@@ -6,9 +6,9 @@
 | [[Project 4a Web Crawler]]   | Design Evaluation                       |
 | [[Project 4b Search Engine]] | Final Code Review                       |
 
-This class contains 4 projects. Each is split into two components: functionality (evaluated with project checkpoints via automated system tests) and design (evaluated with code reviews). You will first pass the functionality checkpoint and then schedule a code review with me to pass the design component.
+This class contains 4 projects. In general, grading for each is split into two components: **functionality** (evaluated with project checkpoints via automated system tests) and **design** (evaluated with code reviews). You will first pass the functionality checkpoint (see below for dates) and then schedule a code review with me to pass the design component.
 
-In all cases, each project _must_ incorporate the functionality and design of the previous project! That means you should work on the projects **sequentially** &ndash; i.e., work on project 1 before starting project 2, finish project 2 before starting project 3, and so on. If you work on multiple projects simultaneously (this is highly discouraged), it is up to you to make sure the changes in one project are reflected in all projects to avoid deductions.
+In all cases, each project _must_ incorporate the functionality and design of the previous project! This means you should work on the projects **sequentially** &ndash; i.e., work on project 1 before starting project 2, finish project 2 before starting project 3, and so on. If you work on multiple projects simultaneously (this is highly discouraged), it is up to you to make sure the changes in one project are reflected in all projects to avoid deductions.
 
 ## Project Setup
 
