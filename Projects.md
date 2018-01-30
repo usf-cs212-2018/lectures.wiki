@@ -1,6 +1,6 @@
 | Project Specifications                 | Project Guides                          |
 |:---------------------------------------|:----------------------------------------|
-| [[Project 1 Inverted Index]] | Setup                                   |
+| [[Project 1 Inverted Index]] | [Setup|Guides: Project Setup]           |
 | [[Project 2 Partial Search]] | Testing (Locally and Remotely)          |
 | [[Project 3 Multithreading]] | Functionality Checkpoint Testing        |
 | [[Project 4a Web Crawler]]   | Design Evaluation                       |
