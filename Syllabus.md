@@ -48,7 +48,7 @@ Students are still required to read through the entire syllabus below.
 **Chris Bryan**  
 :link: [vis.cs.ucdavis.edu/~cjbryan](http://vis.cs.ucdavis.edu/~cjbryan)  
 :email: ~~[cbryan2@usfca.edu](mailto:cbryan2@usfca.edu)~~<sup><em>*Use <a href="https://piazza.com/class/jcr3hdn9irz3lm">Piazza</a> instead.</em></sup>  
-:school: _Office Location TBD_
+:school: _Harney Science Center 403_
 
 
 #### Office Hours
