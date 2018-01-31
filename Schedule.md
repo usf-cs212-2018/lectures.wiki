@@ -40,7 +40,7 @@
       <sup>02/01 Thursday</sup><br/>
       <a href="../tree/master/Files%20and%20Exceptions">Search</a>
       <br>
-      [[Lab:Word Index]]
+      [[Lab: Word Index]]
     </td>
     <td width="33%">
       <sup><sub>:calendar:</sub></sup> <sub>01/29: Drop Deadline</sub><br>
