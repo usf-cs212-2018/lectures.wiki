@@ -43,8 +43,8 @@
       [[Lab:Word Index]]
     </td>
     <td width="33%">
-      <sup><sub>:calendar:</sub></sup> <sub>01/29: Drop Deadline</sub>
-      <sup><sub></sub></sup> <sub>02/01: Homework #1 Due</sub>
+      <sup><sub>:calendar:</sub></sup> <sub>01/29: Drop Deadline</sub><br>
+      <sup><sub></sub></sup> <sub>02/01: ArugmentMap (HW #1) Due</sub>
     </td>
   </tr>
 
@@ -60,6 +60,7 @@
       [[Regular Expressions]]<br>
       [[Lab: HTML Cleaner]]
     </td>
+      <sup><sub></sub></sup> <sub>02/08: Word Index (HW #2) Due</sub>
     <td width="33%">
     </td>
   </tr>
