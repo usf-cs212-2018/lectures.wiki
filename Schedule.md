@@ -44,7 +44,7 @@
     </td>
     <td width="33%">
       <sup><sub>:calendar:</sub></sup> <sub>01/29: Drop Deadline</sub><br>
-      <sup><sub></sub></sup> <sub>02/01: ArugmentMap (HW #1) Due</sub>
+      <sup><sub></sub></sup> <sub>02/01: ArugmentMap HW Due</sub>
     </td>
   </tr>
 
