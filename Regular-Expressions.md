@@ -15,6 +15,7 @@ The following classes from the [Java 8 API](http://docs.oracle.com/javase/8/docs
 
 The following websites might also be useful:
 
+- [Regex101](https://regex101.com/): *Online tester for regular expressions. Gives instant feedback*
 - [RegExr v2.0](http://www.regexr.com/): *Useful tool for crafting and debugging regular expressions.*
 - [Regex One](https://regexone.com/): *Interactive regular expression tutorial.*
 - [Regex Crossword](http://regexcrossword.com/): *Learn regexes via an online crossword game.*
