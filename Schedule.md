@@ -43,7 +43,6 @@
       [[Lab: Word Index]]
     </td>
     <td width="33%">
-      <sup><sub>:calendar:</sub></sup> <sub>01/29: Drop Deadline</sub><br>
       <sup><sub></sub></sup> <sub>02/01: Arugment Map HW Due</sub>
     </td>
   </tr>
@@ -63,6 +62,7 @@
       <sup><sub></sub></sup> <sub>02/08: Word Index (HW #2) Due</sub>
     <td width="33%">
       <sup><sub></sub></sup> <sub>02/08: Word Index HW Due</sub>
+      <sup><sub>:calendar:</sub></sup> <sub>02/09: Drop Deadline</sub><br>
     </td>
   </tr>
 
@@ -79,6 +79,7 @@
       [[Lab: JSON Writer]]
     </td>
     <td width="33%">
+      <sup><sub></sub></sup> <sub>02/15: HTML Cleaner HW Due</sub>
     </td>
   </tr>
 
