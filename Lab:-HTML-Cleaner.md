@@ -8,7 +8,7 @@ Please finish this assignment before starting the rest of this lab. Make sure yo
 
 If you have completed the Word Index homework, work on the following during the remainder of lab:
 
-- Start the [HTML Cleaner](https://classroom.github.com/a/msLIFsJR) homework assignment. If you need more review of regular expressions before beginning, you can review resources on the class page: [[Regular Expressions]].
+- Start the [HTML Cleaner](https://classroom.github.com/a/msLIFsJR) homework assignment. If you need more review of regular expressions before beginning, see resources on the class page: [[Regular Expressions]].
 
 - Work on your first [[project|Projects]].
 
