@@ -23,6 +23,8 @@ To earn credit for project functionality, you must successfully complete the fol
  
 The TA will remotely test your project. If everything passes *and* you created the issue correctly, he will update your grade on Canvas and enter instructions on how to sign up for a code review appointment. Otherwise, you will be asked to fix the issues and resubmit.
 
+❗️ _Do not sign up for a code review before Priyam has verified you pass the functionality checkpoint and given you the okay._
+
 ### Changes Before Code Review
 
 Consider cleaning up your code in preparation of code review. This includes making sure your code is properly formatted and your variable/member, function/method, and class names follow the naming conventions ([link1](http://www.oracle.com/technetwork/java/index-135089.html),[link2](https://google.github.io/styleguide/javaguide.html)), as well as making sure all classes and methods have Javadoc comments ([link3](http://www.oracle.com/technetwork/articles/java/index-137868.html)). 
