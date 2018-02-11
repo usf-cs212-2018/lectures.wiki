@@ -21,9 +21,9 @@ To earn credit for project functionality, you must successfully complete the fol
 
       2. Click on the "Add Card" and located the issue you just created. Drag it to the `Functionality` column.
  
-The TA will remotely test your project. If everything passes *and* you created the issue correctly, he will update your grade on Canvas and enter instructions on how to sign up for a code review appointment. Otherwise, you will be asked to fix the issues and resubmit.
+The TA will remotely test your project. If everything passes *and* you created the issue correctly, he will update your grade on Canvas and give instructions on how to sign up for a code review appointment. Otherwise, you will be asked to fix the issues and resubmit.
 
-❗️ _Do not sign up for a code review before Priyam has verified you pass the functionality checkpoint and Priyam has given you the okay._
+❗️ _Do not sign up for a code review before Priyam has verified you pass the functionality checkpoint and has given you the okay._
 
 ### Changes Before Code Review
 
