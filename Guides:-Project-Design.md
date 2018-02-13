@@ -23,7 +23,7 @@ You will receive a 100% when you pass the code review &ndash; no matter how many
 
 - **Pass**: This means you passed code review and do not need to resubmit this project. You may now move on to the next project. Remember to incorporate all of the functionality and design of this project in your next project!
 - **Warn**: This means you passed code review and do not need to resubmit this project. You may move on to the next project, but there are some comments you must address in your next project submission to avoid deductions in your next review.
-- **Fail**: This means you did not passed code review and must resubmit this project. You must first address all of the review comments and re-verify you are passing the project functionality tests before resubmitting your project for code review.
+- **Fail**: This means you did not pass the code review and must resubmit this project. You must first address all of the review comments and re-verify you are passing the project functionality tests before resubmitting your project for code review.
 
 It is highly likely you will fail code review at least once. Deductions are only made if you do not take this process seriously and waste the time of the instructor or teacher assistant. Specifically, the project grade will be adjusted as follows:
 
