@@ -95,6 +95,7 @@
       [[Lab: OOP]]
     </td>
     <td width="33%">
+      <sup><sub>:checkered_flag:</sub></sup> <sub>02/20: Project 1 100%</sub>
     </td>
   </tr>
 
