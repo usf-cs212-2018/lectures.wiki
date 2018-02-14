@@ -61,7 +61,7 @@
     </td>
       <sup><sub></sub></sup> <sub>02/08: Word Index (HW #2) Due</sub>
     <td width="33%">
-      <sup><sub></sub></sup> <sub>02/08: Word Index HW Due</sub>
+      <sup><sub></sub></sup> <sub>02/08: Word Index HW Due</sub><br>
       <sup><sub>:calendar:</sub></sup> <sub>02/09: Drop Deadline</sub><br>
     </td>
   </tr>
@@ -79,7 +79,6 @@
       [[Lab: JSON Writer]]
     </td>
     <td width="33%">
-      <sup><sub></sub></sup> <sub>02/15: HTML Cleaner HW Due</sub>
     </td>
   </tr>
 
@@ -95,7 +94,7 @@
       [[Lab: OOP]]
     </td>
     <td width="33%">
-      <sup><sub>:checkered_flag:</sub></sup> <sub>02/20: Project 1 100%</sub>
+      <sup><sub>:checkered_flag:</sub></sup> <sub>02/20: [[Project 1 Checkpoint|Project-1]]</sub>
     </td>
   </tr>
 
