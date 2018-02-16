@@ -1,6 +1,6 @@
 ## High Priority
 
-The [[Word Index|Lab: Word Index]] assignment is due ~~TONIGHT~~ **TOMORROW** 2/08 at 11:59pm.
+The [[Word Index|Lab: Word Index]] assignment is due TONIGHT 2/08 at 11:59pm.
 
 Please finish this assignment before starting the rest of this lab. Make sure you are passing the unit tests on the CS Lab machines.
 
