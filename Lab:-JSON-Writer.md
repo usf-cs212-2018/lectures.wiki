@@ -1,6 +1,6 @@
 ## High Priority
 
-The [[HTML Cleaner|Lab: HTML Cleaner]] homework is due TONIGHT 2/15 at 11:59pm. 
+The [[HTML Cleaner|Lab: HTML Cleaner]] homework is due ~~TONIGHT~~ **TOMORROW** 2/15 at 11:59pm. 
 
 The [Regex Basics Quiz](https://usfca.instructure.com/courses/1575500/quizzes/2323569) is due Sunday 2/18 at 11:59pm.
 
