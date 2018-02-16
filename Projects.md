@@ -1,7 +1,7 @@
 | Project Specifications                 | Project Guides (these apply to ALL projects) |
 |:---------------------------------------|:----------------------------------------|
 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-1">Project 1 Inverted Index</a> | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Setup">Setup</a> |
-| [[Project 2 Partial Search]] | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Testing">Testing (Locally and Remotely)</a> |
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-2">Project 2 Partial Search</a> | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Testing">Testing (Locally and Remotely)</a> |
 | [[Project 3 Multithreading]] | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Functionality">Functionality Checkpoint Testing</a> |
 | [[Project 4a Web Crawler]]   | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Design">Design Evaluation</a> |
 | [[Project 4b Search Engine]] | Final Code Review |
