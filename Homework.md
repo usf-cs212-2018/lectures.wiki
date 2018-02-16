@@ -2,8 +2,8 @@
 |:----:|:---------------|:----  |:----:|:----:|
 | 1    | Argument Map    |[GC Link](https://classroom.github.com/a/gTy6SpvX)| [Jan 25 Lab](Lab%3A-Argument-Map) | Feb 1 |
 | 2    | Word Index      | [GC Link](https://classroom.github.com/a/a0-iwM9G)| [Feb 1 Lab](Lab%3A-Word-Index) | Feb 8 |
-| 3    | HTML Cleaner    |       |   
-| 4    | JSON Writer     |       |   
+| 3    | HTML Cleaner    | [GL Link](https://classroom.github.com/a/msLIFsJR)| [Feb 8 Lab](Lab%3A-HTML-Cleaner) | Feb 16 |
+| 4    | JSON Writer     | [GL Link](https://classroom.github.com/a/0ApiB6fE) | [Feb 15 Lab](Lab%3A-JSON-Writer) | Feb 22 |
 | 5    | *N/A*           |       |   
 | 6    | Book Sorter     |       |   
 | 7    | *N/A*           |       |   
