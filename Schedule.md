@@ -85,6 +85,7 @@
     <td width="33%">
       <sup>02/20 Tuesday</sup><br/>
       [[OO Programming]]
+      [[Inheritance]]
     </td>
     <td width="33%">
       <sup>02/22 Thursday</sup><br/>
@@ -101,6 +102,7 @@
     <td width="33%">
       <sup>02/27 Tuesday</sup><br/>
       [[Inheritance]]
+      [[Logging]]
     </td>
     <td width="33%">
       <sup>03/01 Thursday</sup><br/>
@@ -141,7 +143,6 @@
     <td width="33%">
       <sup>03/20 Tuesday</sup><br/>
       [[Unit Testing]]<br>
-      [[Logging]]
     </td>
     <td width="33%">
       <sup>03/22 Thursday</sup><br/>
@@ -214,6 +215,7 @@
       [[Lab: Link Parser]]
     </td>
     <td width="33%">
+      <sup><sub>:checkered_flag:</sub></sup> <sub>04/17: [[Project 3 Checkpoint|Project-3]]</sub><br>
     </td>
   </tr>
 
@@ -260,7 +262,8 @@
       [[User Accounts]]
     </td>
     <td width="33%">
-      <sup><sub>:calendar:</sub></sup> <sub>5/10: Last day of classes</sub> 
+      <sup><sub>:calendar:</sub></sup> <sub>5/10: Last day of classes</sub> <br>
+      <sup><sub>:checkered_flag:</sub></sup> <sub>05/15: [[Project 4 Checkpoint|Project-4]]</sub><br>
     </td>
   </tr>
 
