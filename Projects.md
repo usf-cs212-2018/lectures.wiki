@@ -1,10 +1,17 @@
-| Project Specifications                 | Project Guides (these apply to ALL projects) |
-|:---------------------------------------|:----------------------------------------|
-| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-1">Project 1 Inverted Index</a> | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Setup">Setup</a> |
-| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-2">Project 2 Partial Search</a> | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Testing">Testing (Locally and Remotely)</a> |
-| [[Project 3 Multithreading]] | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Functionality">Functionality Checkpoint Testing</a> |
-| [[Project 4a Web Crawler]]   | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Design">Design Evaluation</a> |
-| [[Project 4b Search Engine]] | Final Code Review |
+| Project Specifications                 | 
+|:---------------------------------------|
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-1">Project 1 Inverted Index</a> | 
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-2">Project 2 Partial Search</a> |
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-3">Project 3 Multithreading</a> | 
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-4">Project 4 Web Crawler and Search Engine</a> | 
+
+| Project Guides (these apply to all projects) |
+|:---------------------------------------------|
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Setup">Setup</a> |
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Testing">Testing (Locally and Remotely)</a> |
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Functionality">Functionality Checkpoint Testing</a> |
+| <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Design">Design Evaluation</a> |
+| [[Final Code Review]] |
 
 This class contains 4 projects. In general, grading for each is split into two components: **functionality** (evaluated with project checkpoints via automated system tests) and **design** (evaluated with code reviews). You will first pass the functionality checkpoint (see below for dates) and then schedule a code review with me to pass the design component.
 
