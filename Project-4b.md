@@ -2,7 +2,9 @@
 
 For this project, you will create a customizable search engine that builds off all your previous projects. This project will use multithreading, an inverted index, servlets, sockets, cookies, Jetty, HTTP, and HTML.
 
-**:warning: You must pass 100% of the [[web crawler|Project 4a]] tests to be eligible for these points.**
+<table><tr><td><em>
+:warning: You must pass 100% of the [[web crawler|Project 4a]] tests to be eligible for these points.
+</em></td></tr></table>
 
 ## Functionality
 
@@ -26,9 +28,9 @@ You must implement a minimum of 60 points worth of additional features. These fe
 
   - **Search History (10 points):** Store a history of all search queries entered by a user, and allow the user to view and clear that history.
   
-  - **Visited Results (10 points):** Store a history of all search results visited by a user, and allow the user to view and clear that history. *Hint:* Modify the search result links to direct back to your search engine, so that you may first store that the link was visited and then redirect the user to the link selected.
+  - **Visited Results (10 points):** Store a history of all search results visited by a user, and allow the user to view and clear that history. (*Hint:* Modify the search result links to direct back to your search engine, so that you may first store that the link was visited and then redirect the user to the link selected.)
   
-  - **Favorite Results (10 points):** Allow a user to save favorite search results, and allow the user to view and clear those favorites. *Hint:* Add a special link to each result that saves it as a favorite, but consider how to do this in the least disruptive way for the user. 
+  - **Favorite Results (10 points):** Allow a user to save favorite search results, and allow the user to view and clear those favorites. (*Hint:* Add a special link to each result that saves it as a favorite, but consider how to do this in the least disruptive way for the user.)
 
   - **Time Stamps (5 points):** Add timestamps to each item stored per user. For example, add timestamps to the user's search history. *You are expected to implement this for all related features to earn full credit. For example, if you implement search history and visited results, timestamps should be added to BOTH features for full credit.*
 
@@ -58,7 +60,7 @@ You must implement a minimum of 60 points worth of additional features. These fe
   
   - **Graceful Shutdown (10 points)**: Allow an administrator to trigger a *graceful* shutdown of your search engine without calling `System.exit()`. You will need to create a special servlet for this feature.
 
-  - **StringTemplate (5 points)**: Use `StringTemplate` to generate your HTML instead of several `println()` statements. See for <http://www.cs.usfca.edu/~parrt/course/601/lectures/stringtemplate.html> more information on `StringTemplate`.
+  - **StringTemplate (5 points)**: Use `StringTemplate` to generate your HTML instead of several `println()` statements. See <a href="http://www.cs.usfca.edu/~parrt/course/601/lectures/stringtemplate.html">CS 601 - StringTemplate</a> more information on `StringTemplate`.
 
   - **Search Statistics (5 points)**: Display the total number of results along with the time it took to calculate and fetch those results.
 
@@ -84,6 +86,6 @@ The majority of the output for this project will be in the form of HTTP response
 
 ## Testing
 
-No tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor during your [[final code review appointment|Final Code Reviews]] during finals week.
+No tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor (Prof. Bryan) during your [[final code review appointment|Final Code Reviews]] during finals week.
 
 
