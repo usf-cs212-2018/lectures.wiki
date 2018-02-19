@@ -89,6 +89,7 @@
     </td>
     <td width="33%">
       <sup>02/22 Thursday</sup><br/>
+      [[Inheritance]]
       [[Lab: OOP]]
     </td>
     <td width="33%">
@@ -101,8 +102,8 @@
     <td nowrap><sup>06</sup></td>
     <td width="33%">
       <sup>02/27 Tuesday</sup><br/>
-      [[Inheritance]]
-      [[Logging]]
+      [[Logging]]<br>
+      [[Unit Testing]]
     </td>
     <td width="33%">
       <sup>03/01 Thursday</sup><br/>
