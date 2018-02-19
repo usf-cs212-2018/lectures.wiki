@@ -89,7 +89,7 @@
     </td>
     <td width="33%">
       <sup>02/22 Thursday</sup><br/>
-      [[Inheritance]]
+      [[Inheritance]] <br>
       [[Lab: OOP]]
     </td>
     <td width="33%">
