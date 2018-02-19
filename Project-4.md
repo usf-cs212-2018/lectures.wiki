@@ -21,7 +21,9 @@ For this project, you will extend your [[previous project|Project 3]] to support
 
 See the [[Web Crawler|Project 4a]] for additional details.
 
+<table><tr><td><em>
 **:warning: You must pass functionality and design for [[Project 3]] to be eligible for these points.**
+</em></td></tr></table>
 
 # Search Engine
 
@@ -29,7 +31,8 @@ For this project, you will create a customizable search engine that builds off a
 
 See the [[Search Engine|Project 4b]] for additional details.
 
+<table><tr><td><em>
 **:warning: You must pass 100% of the web crawler tests to be eligible for these points.**
-
+</em></td></tr></table>
 
 
