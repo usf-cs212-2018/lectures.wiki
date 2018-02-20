@@ -11,7 +11,7 @@
 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Testing">Testing (Locally and Remotely)</a> |
 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Functionality">Functionality Checkpoint Testing</a> |
 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Guides%3A-Project-Design">Design Evaluation</a> |
-| [[Final Code Review]] |
+| [[Final Code Reviews]] |
 
 This class contains 4 projects. In general, grading for each is split into two components: **functionality** (evaluated with project checkpoints via automated system tests) and **design** (evaluated with code reviews). You will first pass the functionality checkpoint (see below for dates) and then schedule a code review with me to pass the design component.
 
