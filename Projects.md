@@ -40,7 +40,7 @@ Each project grade is split into two components: [[functionality|Guides: Project
 
 Keep in mind that there are both **pass requirements** and related **cutoff deadline** for the projects. Specifically:
 
-  - **At a minimum**, students must pass the functionality requirements for 2 projects and the design requirements for at least 1 project by the [[project cutoff|Syllabus#project-cutoff]] deadline on April 9, 2017 at 11:59pm.
+  - **At a minimum**, students must pass the functionality requirements for 2 projects and the design requirements for at least 1 project by the [[project cutoff|Syllabus#project-cutoff]] deadline on April 9, 2018 at 11:59pm.
 
   - Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by their [[final code review|Guides: Final Code Review]] appointment during finals week.
 
