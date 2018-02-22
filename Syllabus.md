@@ -139,7 +139,7 @@ Each project grade is split into two components: functionality (evaluated with p
 
 There are two project pass requirements for this course:
 
-  1. Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least 1 project by the project cutoff deadline. **The project cutoff deadline is Sunday, April 8, 2017 at 11:59pm** (the day before the withdraw deadline).
+  1. Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least 1 project by the project cutoff deadline. **The project cutoff deadline is Sunday, April 8, 2018 at 11:59pm** (the day before the withdraw deadline).
 
   2. Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by the end of the semester. More specifically, this milestone must be met by your final code review appointment during finals week.
 
