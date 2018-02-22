@@ -24,7 +24,7 @@
 
 ## Code
 
-- [Inheritance](https://github.com/usf-cs212-2017/lectures/tree/master/Inheritance)
+- [Inheritance](https://github.com/usf-cs212-2018/lectures/tree/master/Inheritance)
 
 ## Resources
 
