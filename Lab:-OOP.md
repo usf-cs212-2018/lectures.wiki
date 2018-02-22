@@ -5,9 +5,9 @@ The [JSON Writer](https://classroom.github.com/a/0ApiB6fE) homework is due TONIG
 The following assignments are due TOMORROW 2/23 at 11:59pm.
 
 - [OOP: Members](https://usfca.instructure.com/courses/1575500/quizzes/2323718)
-- [OOP: Instances]()
-- [OOP: Mutability, Part 1]()
-- [OOP: Mutability, Part 2]()
+- [OOP: Instances](https://usfca.instructure.com/courses/1575500/quizzes/2323719)
+- [OOP: Mutability, Part 1](https://usfca.instructure.com/courses/1575500/quizzes/2323720)
+- [OOP: Mutability, Part 2](https://usfca.instructure.com/courses/1575500/quizzes/2323721/)
 
 Please work on these assignments before starting the rest of this lab.
 
