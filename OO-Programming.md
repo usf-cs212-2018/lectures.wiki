@@ -1,6 +1,6 @@
 ## Lecture Code ##
 
-- [Object-Oriented Programming (OOP) Principles](https://github.com/usf-cs212-2017/lectures/tree/master/OOP%20Principles)
+- [Object-Oriented Programming (OOP) Principles](https://github.com/usf-cs212-2018/lectures/tree/master/OOP%20Principles)
 
 ## Resources ##
 
