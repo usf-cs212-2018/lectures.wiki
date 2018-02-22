@@ -11,7 +11,7 @@
 ## Videos
 
 <table><tr><td><em>
-:+1: These are from the 2017 class and cover the same material, but are a great source for review.
+:+1: Sophie's videos are from the 2017 course, but are a great source for review.
 </em></td></tr></table>
 
 
