@@ -1,14 +1,14 @@
 | Week | Homework       | | | Due Date | 
 |:----:|:---------------|:----  |:----:|:----:|
-| 1    | Argument Map    |[GC Link](https://classroom.github.com/a/gTy6SpvX)| [Jan 25 Lab](Lab%3A-Argument-Map) | Feb 1 |
-| 2    | Word Index      | [GC Link](https://classroom.github.com/a/a0-iwM9G)| [Feb 1 Lab](Lab%3A-Word-Index) | Feb 8 |
-| 3    | HTML Cleaner    | [GL Link](https://classroom.github.com/a/msLIFsJR)| [Feb 8 Lab](Lab%3A-HTML-Cleaner) | Feb 16 |
-| 4    | JSON Writer     | [GL Link](https://classroom.github.com/a/0ApiB6fE) | [Feb 15 Lab](Lab%3A-JSON-Writer) | Feb 22 |
+| 1    | Argument Map    | [GC Link](https://classroom.github.com/a/gTy6SpvX) | [Jan 25 Lab](Lab%3A-Argument-Map) | Feb 1 |
+| 2    | Word Index      | [GC Link](https://classroom.github.com/a/a0-iwM9G) | [Feb 1 Lab](Lab%3A-Word-Index)    | Feb 8 |
+| 3    | HTML Cleaner    | [GC Link](https://classroom.github.com/a/msLIFsJR) | [Feb 8 Lab](Lab%3A-HTML-Cleaner)  | Feb 16 |
+| 4    | JSON Writer     | [GC Link](https://classroom.github.com/a/0ApiB6fE) | [Feb 15 Lab](Lab%3A-JSON-Writer)  | Feb 22 |
 | 5    | *N/A*           |       | [Feb 22 Lab](Lab%3A-OOP)
-| 6    | Book Sorter     |       |   
+| 6    | Book Sorter     | [GC Link](https://classroom.github.com/a/leIfLxXP)| [Mar 1 Lab]() | Mar 8 |  
 | 7    | *N/A*           |       |   
 | 8    | *Spring Break*  |       |   
-| 9    | Log4j Setup     |       |
+| 9    | Log4j2 Setup    | [GC Link](https://classroom.github.com/a/Qmm_NKXo) | 
 | 10   | Read Write Lock |       |
 | 11   | Prime Finder    |       |
 | 12   | *N/A*	         |       |
