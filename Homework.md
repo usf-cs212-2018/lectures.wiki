@@ -9,7 +9,7 @@
 | 7    | *N/A*           |       |   
 | 8    | *Spring Break*  |       |   
 | 9    | Log4j2 Setup    | [GC Link](https://classroom.github.com/a/Qmm_NKXo) | 
-| 10   | Read Write Lock |       |
+| 10   | Read Write Lock | [GC Link](https://classroom.github.com/a/HIVkHn2y) |
 | 11   | Prime Finder    |       |
 | 12   | *N/A*	         |       |
 | 13   | Link Parser     |       |
