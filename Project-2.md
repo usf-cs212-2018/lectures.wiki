@@ -11,6 +11,18 @@ Your search results must be sorted such that the most relevant search result is 
 
 ## Functionality ##
 
+<div><table><tr><td>
+📆 The functionality checkpoints for Project 2 are as follows:
+<ul>
+<li>105% - March 13</li>
+<li><b>100% - March 20</b></li>
+<li>90% - March 27</li>
+<li>80% - April 3</li>
+<li>70% - April 10</li>
+<li>0% (Cutoff) - After April 10</li>
+</ul>
+</td></tr></table></div>
+
 For this project, your code must pass all of the [[previous project requirements|Project 1]] and support the following additional functionality:
 
 - Process additional command-line parameters to determine the file to parse for queries. See the [Input](#input) and [Output](#output) sections below for specifics.
