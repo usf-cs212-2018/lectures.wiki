@@ -32,9 +32,9 @@ This includes using your laptop or phone, opening any other program other than a
 
 ## Exam Retake
 
-You will have an opportunity to retake the exam during the next class period (Thursday, March 8). You will be able to earn back a percentage of points that you missed on your original attempt. The exact percentage will be determined by the exam average.
+You will have an opportunity to retake the exam during the next class period (Thursday, March 8). This potentially allows you to earn back a percentage of points that you missed on your original attempt.
 
-**There is no partial credit on the retake.** You either correctly answer the question and get a percentage of the missed points back, or receive no additional credit.
+If you choose to do this, you will retake the ENTIRE exam. Your final exam score will be based on a percentage of the difference between your second and first attempt, with the exact percentage determined by the overall exam average.  If you do worse during your second attempt, then your first score will be used (i.e. you will not lose points).
 
 You must be in-class for the retake. The retake format is the same as before, except that you can also consult the instructor for hints. The instructor will also go through hints for difficult questions on the board during the retake process.
 
