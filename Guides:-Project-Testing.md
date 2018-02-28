@@ -62,7 +62,7 @@ Now that you have created a release, you can run the `project` script remotely o
 Then, you can run the script as follows:
 
 ```
-/home/public/cs212/project GitHubUserName v#.#.#
+/home4/public/cs212/project GitHubUserName v#.#.#
 ```
 
 Replace `GitHubUserName` with your GitHub username (not your USF/CS username), and `v#.#.#` with your release number. The script will output which tests you passed or failed. If all of the tests passed, you are ready for project verification and code review! If not, you can view a detailed report of what went wrong in your home directory.
