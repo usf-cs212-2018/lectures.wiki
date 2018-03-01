@@ -104,11 +104,10 @@
       <sup>02/27 Tuesday</sup><br/>
       [[Inheritance]] <br>
       [[Logging]]<br>
-      [[Unit Testing]]
     </td>
     <td width="33%">
       <sup>03/01 Thursday</sup><br/>
-      [[Unit Testing]] <br>
+      [[Logging]] <br>
       [[Exam 1 Review]]<br>
       [[Lab: Book Sorter]]
     </td>
