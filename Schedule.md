@@ -148,6 +148,7 @@
     </td>
     <td width="33%">
       <sup>03/22 Thursday</sup><br/>
+      [[Multithreading]]<br>
       [[Lab: Debugging]]
     </td>
     <td width="33%">
@@ -160,7 +161,6 @@
     <td nowrap><sup>10</sup></td>
     <td width="33%">
       <sup>03/27 Tuesday</sup><br/>
-      [[Multithreading]]<br>
       [[Synchronization]]
     </td>
     <td width="33%">
