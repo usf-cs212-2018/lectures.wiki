@@ -145,11 +145,11 @@
     <td width="33%">
       <sup>03/20 Tuesday</sup><br/>
       [[Unit Testing]]<br>
+      [[Lab: Debugging]]
     </td>
     <td width="33%">
       <sup>03/22 Thursday</sup><br/>
-      [[Multithreading]]<br>
-      [[Lab: Debugging]]
+      [[Multithreading]]
     </td>
     <td width="33%">
       <sup><sub>:checkered_flag:</sub></sup> <sub>03/20: [[Project 2 Checkpoint|Project-2]]</sub><br>
