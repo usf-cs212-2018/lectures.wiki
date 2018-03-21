@@ -11,7 +11,7 @@ Please work on these projects before starting the rest of this lab.
 
 If you have completed the high priority items above, please work on the following during the remainder of lab:
 
-- Complete the [Debugging](https://usfca.instructure.com/courses/1575500/quizzes/2323893) quiz in Canvas. It is due at 11:59pm next Friday.
+- Complete the [Debugging](https://usfca.instructure.com/courses/1575500/quizzes/2323893) quiz in Canvas. It is due at 11:59pm next Tuesday (March 27).
 
 - Configure `log4j2` in Eclipse as a user library and make sure you can successfully run the [[lecture code|Logging]] in Eclipse. The lecture slides include steps, and there is an [old guide](http://tutoringcenter.cs.usfca.edu/resources/adding-user-libraries-in-eclipse.html) on the Tutoring Center website.
 
