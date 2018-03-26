@@ -200,7 +200,7 @@
     </td>
     <td width="33%">
       :calendar: 04/09: Withdraw Deadline<br>
-      :warning: 04/10: [[Project Cutoff|Syllabus]]
+      :warning: 04/10: [[Project Cutoff|Syllabus#project-cutoff]]
     </td>
   </tr>
 
