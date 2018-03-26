@@ -93,7 +93,7 @@
       [[Lab: OOP]]
     </td>
     <td width="33%">
-      :checkered_flag: 02/20: [[Project 1 Checkpoint|Project-1]]<br>
+      :checkered_flag: <sup><sub>02/20: [[Project 1 Checkpoint|Project-1]]</sup></sub><br>
     </td>
   </tr>
 
