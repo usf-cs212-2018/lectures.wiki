@@ -11,7 +11,7 @@
 | 9    | Log4j2 Setup    | [GC Link](https://classroom.github.com/a/Qmm_NKXo) | [Mar 20 Lab](Lab%3A-Book-Sorter) | Mar 27 |
 | 10   | *N/A*	         |       |
 | 11   | Read Write Lock | [GC Link](https://classroom.github.com/a/HIVkHn2y) | [Apr 3 Lab](Lab%3A-Threads) | Apr 10 |
-| 12   | Prime Finder    |       |
+| 12   | Prime Finder    | [GC Link](https://classroom.github.com/a/TWrrohzh) | [Apr 5 Lab](Lab%3A-Work-Queue) | April 12 |
 | 13   | Link Parser     |       |
 | 14   | *N/A*           |       |
 | 15   | *N/A*           |       |
