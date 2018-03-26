@@ -9,7 +9,7 @@
 | 7    | *N/A*           |       |   
 | 8    | *Spring Break*  |       |   
 | 9    | Log4j2 Setup    | [GC Link](https://classroom.github.com/a/Qmm_NKXo) | [Mar 20 Lab](Lab%3A-Book-Sorter) | Mar 27 |
-| 10   | Read Write Lock | [GC Link](https://classroom.github.com/a/HIVkHn2y) |
+| 10   | Read Write Lock | [GC Link](https://classroom.github.com/a/HIVkHn2y) | [Apr 3 Lab](Lab%3A-Threads) | Apr 10 |
 | 11   | Prime Finder    |       |
 | 12   | *N/A*	         |       |
 | 13   | Link Parser     |       |
