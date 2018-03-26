@@ -6,4 +6,6 @@ Please work on the following during the remainder of lab:
 - Complete the [Synchronization](https://usfca.instructure.com/courses/1575500/quizzes/2323892) quiz in Canvas.
 - Start on the [Read Write Lock](https://classroom.github.com/a/bOhC0hYQ) homework assignment.
 
+These assignments will be due April 10th.
+
 Please ask for help from Chris or Priyam if you run into any issues. We will also be walking around class checking on your progress.
