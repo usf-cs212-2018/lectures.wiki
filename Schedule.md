@@ -182,7 +182,7 @@
     <td width="33%">
       <sup>04/05 Thursday</sup><br/>
       [[Work Queues]]<br>
-      [[Lab: Work Queues]]
+      
     </td>
     <td width="33%">
     </td>
@@ -193,11 +193,11 @@
     <td nowrap><sup>12</sup></td>
     <td width="33%">
       <sup>04/10 Tuesday</sup><br/>
-      [[Multithreading]]
+      [[Sockets]]
     </td>
     <td width="33%">
       <sup>04/12 Thursday</sup><br/>
-      [[Sockets]]
+      [[Lab: Work Queues]]
     </td>
     <td width="33%">
       <sup><sub>:calendar:</sub></sup> <sub>04/09: Withdraw Deadline</sub>
