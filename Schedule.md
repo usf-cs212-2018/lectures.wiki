@@ -59,7 +59,7 @@
       [[Lab: HTML Cleaner]]
     </td>
     <td width="33%">
-      <sup><sub>:calendar:</sub></sup> <sub>02/09: Drop Deadline</sub><br>
+      :calendar: 02/09: Drop Deadline<br>
     </td>
   </tr>
 
@@ -93,7 +93,7 @@
       [[Lab: OOP]]
     </td>
     <td width="33%">
-      <sup><sub>:checkered_flag:</sub></sup> <sub>02/20: [[Project 1 Checkpoint|Project-1]]</sub><br>
+      :checkered_flag: 02/20: [[Project 1 Checkpoint|Project-1]]<br>
     </td>
   </tr>
 
@@ -152,7 +152,7 @@
       [[Multithreading]]
     </td>
     <td width="33%">
-      <sup><sub>:checkered_flag:</sub></sup> <sub>03/20: [[Project 2 Checkpoint|Project-2]]</sub><br>
+      :checkered_flag: 03/20: [[Project 2 Checkpoint|Project-2]]<br>
     </td>
   </tr>
 
@@ -199,7 +199,8 @@
       [[Lab: Work Queues]]
     </td>
     <td width="33%">
-      <sup><sub>:calendar:</sub></sup> <sub>04/09: Withdraw Deadline</sub>
+      :calendar: 04/09: Withdraw Deadline<br>
+      :warning: 04/10: [[Project Cutoff|Syllabus]]
     </td>
   </tr>
 
@@ -216,7 +217,7 @@
       [[Lab: Link Parser]]
     </td>
     <td width="33%">
-      <sup><sub>:checkered_flag:</sub></sup> <sub>04/17: [[Project 3 Checkpoint|Project-3]]</sub><br>
+      :checkered_flag: 04/17: [[Project 3 Checkpoint|Project-3]]<br>
     </td>
   </tr>
 
@@ -263,8 +264,8 @@
       [[User Accounts]]
     </td>
     <td width="33%">
-      <sup><sub>:calendar:</sub></sup> <sub>5/10: Last day of classes</sub> <br>
-      <sup><sub>:checkered_flag:</sub></sup> <sub>05/15: [[Project 4 Checkpoint|Project-4]]</sub><br>
+      :calendar: 5/10: Last day of classes <br>
+      :checkered_flag: 05/15: [[Project 4 Checkpoint|Project-4]] <br>
     </td>
   </tr>
 
