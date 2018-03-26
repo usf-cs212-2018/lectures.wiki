@@ -181,7 +181,7 @@
     </td>
     <td width="33%">
       <sup>04/05 Thursday</sup><br/>
-      [[Work Queues]]<br>
+      [[Work Queues|Multithreading]]<br>
     </td>
     <td width="33%">
     </td>
