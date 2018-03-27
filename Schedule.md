@@ -184,6 +184,7 @@
       [[Work Queues|Multithreading]]<br>
     </td>
     <td width="33%">
+      :warning: 04/08: [[Project Cutoff|Syllabus#project-cutoff]]
     </td>
   </tr>
 
@@ -199,8 +200,7 @@
       [[Lab: Work Queues]]
     </td>
     <td width="33%">
-      :calendar: 04/09: Withdraw Deadline<br>
-      :warning: 04/10: [[Project Cutoff|Syllabus#project-cutoff]]
+      :calendar: 04/09: Withdraw Deadline
     </td>
   </tr>
 
