@@ -197,7 +197,7 @@
     </td>
     <td width="33%">
       <sup>04/12 Thursday</sup><br/>
-      [[Lab: Work Queues]]
+      [[Lab: Work Queue]]
     </td>
     <td width="33%">
       :calendar: 04/09: Withdraw Deadline
