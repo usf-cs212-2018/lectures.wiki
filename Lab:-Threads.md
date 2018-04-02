@@ -1,3 +1,11 @@
+## High Priority
+The functionality checkpoints for the following Projects are well PAST DUE. 
+
+- [[Project 1 Inverted Index|Project 1]]
+- [[Project 2 Partial Search|Project 2]]
+
+Keep in mind that the [[project cutoff|Syllabus#project-cutoff]] is Sunday at midnight and the withdraw deadline is Monday.
+
 ## Normal Priority
 
 Please work on the following during the remainder of lab:
