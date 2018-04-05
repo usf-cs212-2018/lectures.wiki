@@ -40,7 +40,7 @@ Each project grade is split into two components: [[functionality|Guides: Project
 
 Keep in mind that there are both **pass requirements** and related **cutoff deadline** for the projects. Specifically:
 
-  - **At a minimum**, students must pass the functionality requirements for 2 projects and the design requirements for at least 1 project by the [[project cutoff|Syllabus#project-cutoff]] deadline on April 9, 2018 at 11:59pm.
+  - **At a minimum**, students must pass the functionality requirements for 2 projects and the design requirements for at least 1 project by the [[project cutoff|Syllabus#project-cutoff]] deadline on April 8, 2018 at 11:59pm.
 
   - Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by their [[final code review|Guides: Final Code Review]] appointment during finals week.
 
@@ -53,7 +53,7 @@ The *tentative* functionality checkpoint grade schedule is as follows:
 | Project       | 105%  | 100%      | 90%   | 80%   | 70%   | 0% (Cutoff) |
 |:--------------|:-----:|:---------:|:-----:|:-----:|:-----:|:------------|
 | [[Project 1]] | 02/13 | **02/20** | 02/27 | 03/06 | 03/13 | *After* 04/10&#42; |
-| [[Project 2]] | 03/13 | **03/20** | 03/27 | 04/03 | 04/10 | *After* 04/10&#42; |
+| [[Project 2]] | 03/13 | **03/20** | 03/27 | 04/03 | 04/10 | *After* 04/08&#42; |
 | [[Project 3]] | 04/10 | **04/17** | 04/24 | 05/01 | 05/08 | *After* 05/15&#42;&#42; |
 | [[Project 4]] | 05/08 | **05/15** | N/A   | N/A   | N/A   | *After* 05/15&#42;&#42; |
 
