@@ -62,7 +62,7 @@ Students are still required to read through the entire syllabus below.
 **Priyam Patel**  
 :email: ~~[pjpatel3@dons.usfca.edu](mailto:pjpatel3@dons.usfca.edu)~~ <sup><em>*Use <a href="https://piazza.com/class/jcr3hdn9irz3lm">Piazza</a> instead.</em></sup><br/>
 :spiral_calendar: Wednesday 4:00pm &ndash; 5:00pm  
-:school: Harney Science Center 430/425
+:school: Harney Science Center 411/413
 
 
 ### Prerequisites
