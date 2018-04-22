@@ -42,10 +42,10 @@ The exam will cover topics on all of the lecture slides, homework assignments, q
 
 The assignments covered include:
 
-- [Log4j Setup](https://classroom.github.com/assignment-invitations/d90949387d329e395eb8ff511c670766)
-- [Read Write Lock](https://classroom.github.com/assignment-invitations/779c0acd914d126649bb70d0fab92009)
-- [Prime Finder](https://classroom.github.com/assignment-invitations/83c74e8941ef713ceff4c35f809626a5)
-- [Link Parser](https://classroom.github.com/assignment-invitations/e2224ee7af2264150b7a13465e1e4ddc)
+- [Log4j Setup](https://classroom.github.com/a/Qmm_NKXo)
+- [Read Write Lock](https://classroom.github.com/a/HIVkHn2y)
+- [Prime Finder](https://classroom.github.com/a/TWrrohzh)
+- [Link Parser](https://classroom.github.com/a/kbTBsTOh)
 
 The quizzes covered include:
 
