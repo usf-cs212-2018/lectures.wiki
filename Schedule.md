@@ -209,11 +209,11 @@
     <td nowrap><sup>13</sup></td>
     <td width="33%">
       <sup>04/17 Tuesday</sup><br/>
-      [[Servlets]]<br>
-      [[Sessions]]
+      [[Servlets]]
     </td>
     <td width="33%">
       <sup>04/19 Thursday</sup><br/>
+      [[Sessions]]<br/>
       [[Lab: Link Parser]]
     </td>
     <td width="33%">
