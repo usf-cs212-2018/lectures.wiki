@@ -231,7 +231,8 @@
     </td>
     <td width="33%">
       <sup>04/26 Thursday</sup><br/>
-      [[Exam 2 Review]]
+      [[Exam 2 Review]]<br>
+      [[Lab: SQL]]
     </td>
     <td width="33%">
     </td>
