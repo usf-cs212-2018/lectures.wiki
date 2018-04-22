@@ -226,8 +226,7 @@
     <td nowrap><sup>14</sup></td>
     <td width="33%">
       <sup>04/24 Tuesday</sup><br/>
-      [[SQL Basics]]<br>
-      [[SQL Joins]]
+      [[SQL]]
     </td>
     <td width="33%">
       <sup>04/26 Thursday</sup><br/>
