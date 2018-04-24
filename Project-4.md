@@ -1,4 +1,4 @@
-For this project, you will build upon your [[previous projects|Project 3]] to create a fully functional search engine. **You must pass both the Thread and Stress tests for [[previous projects|Project 3]] to be eligible for a grade on this project.**
+For this project, you will build upon your [[previous projects|Project 3]] to create a fully functional search engine. **You must pass the functionality checkpoint for [[Project 3]] to be eligible for a grade on this project.**
 
 This project is split into two main components: (1) a web crawler, and (2) a search engine. You must pass the web crawler functionality tests BEFORE starting on the search engine. Similarly, you must implement the search engine core features BEFORE the additional features. 
 
