@@ -22,9 +22,9 @@ The exact tables will depend on which point you are at in the demo script. Refer
 
 ## Getting Started
 
-First, everyone has been assigned a specific `mysql` account to use for this course. You can lookup your account [on Canvas](https://usfca.instructure.com/courses/1566054/pages/sql-accounts). The username and password are initially the same.
+First, everyone has been assigned a specific `mysql` account to use for this course. You can lookup your account [on Canvas](https://usfca.instructure.com/courses/1575500/pages/mysql-accounts). The username and password are initially the same.
 
-:link: [MySQL Accounts](<https://usfca.instructure.com/courses/1566054/pages/sql-accounts>)
+:link: [MySQL Accounts](<https://usfca.instructure.com/courses/1575500/pages/mysql-accounts>)
 
 Next, `ssh` in to one of the CS lab computers and run `mysql`. Remember to use the command `rusers -a` to determine which lab computers are free after you log on to `stargate`:
 

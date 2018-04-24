@@ -1,7 +1,7 @@
 ## Slides
 
 - [Relational Databases - Introduction](../blob/master/Relational%20Databases/slides/Relational%20Databases%20-%20Introduction.pdf)
-- [Relational Databases - SQL](../blob/master/Relational%20Databases/slides/Relational%20Databases%20-%20Introduction.pdf)
+- [Relational Databases - SQL](../blob/master/Relational%20Databases/slides/Relational%20Databases%20-%20SQL.pdf)
 
 ## Examples
 
