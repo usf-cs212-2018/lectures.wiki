@@ -8,8 +8,8 @@ This is the **last** project for this course. There will be no design grade for 
 |:----------:|:------------|
 | 20/20 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-4a">Web Crawler Functionality</a> |
 | 20/20 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-4b">Search Engine Core Functionality</a> |
-| 70/60 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-4b">Search Engine Additional Functionality</a> |
-| **110/100** | **Project 4 Functionality Total** |
+| 80/60 | <a href="https://github.com/usf-cs212-2018/lectures/wiki/Project-4b">Search Engine Additional Functionality</a> |
+| **120/100** | **Project 4 Functionality Total** |
 
 Regardless of what you implemented, you will NOT earn points for the search engine if you are not passing 100% of the web crawler tests, and will NOT earn points for additional functionality if you have not fully implemented the core functionality!
 
