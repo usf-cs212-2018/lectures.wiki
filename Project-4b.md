@@ -70,7 +70,7 @@ You may implement extra additional features for extra credit. See below for deta
 
 ### Extra Credit ###
 
-You may implement more additional features than necessary to receive extra credit on this project. You may earn up to 10 extra credit points for implementing extra additional features.
+You may implement more additional features than necessary to receive extra credit on this project. You may earn up to 20 extra credit points for implementing extra additional features.
 
 ## Input
 
@@ -86,6 +86,6 @@ The majority of the output for this project will be in the form of HTTP response
 
 ## Testing
 
-No tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor (Prof. Bryan) during your [[final code review appointment|Final Code Reviews]] during finals week.
+No tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor (Prof. Bryan) during your [[final code review appointment|Final Code Reviews]] during finals week. If you are adding database support, you may either connect to your `sql.cs.usfca.edu` database or run a local SQL instance. You may need to have your own computer for the demo, as my machine will probably not be set up correctly to run it.
 
 
