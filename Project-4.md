@@ -2,7 +2,7 @@ For this project, you will build upon your [[previous projects|Project 3]] to cr
 
 This project is split into two main components: (1) a web crawler, and (2) a search engine. You must pass the web crawler functionality tests BEFORE starting on the search engine. Similarly, you must implement the search engine core features BEFORE the additional features. 
 
-This is the **last** project for this course. There will be no design grade for this project, only a functionality grade. However, you may earn up to a 110% on this project. The grade breakdown is as follows:
+This is the **last** project for this course. There will be no design grade for this project, only a functionality grade. However, you may earn up to a 120% on this project. The grade breakdown is as follows:
 
 | Max Points | Description |
 |:----------:|:------------|
