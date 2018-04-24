@@ -40,7 +40,7 @@ You must implement a minimum of 60 points worth of additional features. These fe
   
   - **Last Login Time (5 points)**: Track and display the last time the user logged into your search engine. If you are not implementing user accounts, track the last time the user visited your search engine instead.
 
-- **Database Support:** The following features require you to connect your search engine to a database over JDBC.
+- **Database Support:** The following features require you to connect your search engine to a database over JDBC. I recommend you connect to your `sql.cs.usfca.edu` database.
 
   - **User Accounts (20 points):** Allow users to register, login, and logout of an account with your search engine. You will need to securely store usernames and passwords in a database for this feature, and use some form of session tracking to determine if a user is logged in to the search engine.
   
@@ -86,6 +86,4 @@ The majority of the output for this project will be in the form of HTTP response
 
 ## Testing
 
-No tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor (Prof. Bryan) during your [[final code review appointment|Final Code Reviews]] during finals week. If you are adding database support, you may either connect to your `sql.cs.usfca.edu` database or run a local SQL instance. You may need to have your own computer for the demo, as my machine will probably not be set up correctly to run it.
-
-
+No tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor (Prof. Bryan) during your [[final code review appointment|Final Code Reviews]] during finals week. I recommend you have your own computer for the demo, in case my computer renders differently from what is expected.
