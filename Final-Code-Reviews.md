@@ -1,8 +1,3 @@
-<table><tr><td><em>
-:construction: This page is still tentative, however it should be finalized by the time everyone starts this project. - Chris
-</em></td></tr></table>
-
-
 Here are some details regarding how your final project code reviews will be handled. **You can only have the functionality of one project and the design of one project evaluated during your final code review appointment.** These do not have to be the same project, but must be consecutive projects. See the following sections for details.
 
 ## Normal Review Cutoff
