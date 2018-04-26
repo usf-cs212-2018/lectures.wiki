@@ -19,7 +19,9 @@ If you have completed the high priority items above, please work on the followin
 
 Please ask for help from Chris or Priyam if you run into any issues. We will also be walking around class checking on your progress.
 
+<table><tr><td><em>
 :warning: Check the deadline of these quizzes! They have a shorter deadline schedule due to the upcoming exam.
+</em></td></tr></table>
 
 ## Extra Credit Opportunity
 
