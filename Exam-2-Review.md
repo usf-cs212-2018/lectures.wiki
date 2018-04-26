@@ -22,7 +22,7 @@ This includes using your laptop or phone, opening any other program other than a
 
 ## Exam Retake
 
-Like Exam 1, you will have an opportunity to retake the exam during the next class period. You will retake the ENTIRE exam (not just the questions you got wrong). You will be able to earn back a percentage of points that you missed on your original attempt. The exact percentage is determined by the exam average.
+Like Exam 1, you will have an opportunity to retake the exam during the next class period on Thursday, May 3rd. You will retake the ENTIRE exam (not just the questions you got wrong). You will be able to earn back a percentage of points that you missed on your original attempt. The exact percentage is determined by the exam average.
 
 You must be in-class for the retake. The retake format is the same as before, except that you can also consult the instructor for hints. The instructor will also go through hints for difficult questions on the board during the retake process.
 
@@ -43,7 +43,7 @@ The exam will cover topics on all of the lecture slides, homework assignments, q
 The assignments covered include:
 
 - [Log4j Setup](https://classroom.github.com/a/Qmm_NKXo)
-- [Read Write Lock](https://classroom.github.com/a/HIVkHn2y)
+- [Read Write Lock](https://classroom.github.com/a/bOhC0hYQ)
 - [Prime Finder](https://classroom.github.com/a/TWrrohzh)
 - [Link Parser](https://classroom.github.com/a/kbTBsTOh)
 
