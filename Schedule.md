@@ -261,7 +261,7 @@
     </td>
     <td width="33%">
       <sup>05/10 Thursday</sup><br/>
-      [[User Accounts]]
+      [[User Accounts|JDBC]]
     </td>
     <td width="33%">
       :calendar: 5/10: Last day of classes <br>
