@@ -27,7 +27,7 @@ Please ask for help from Chris or Priyam if you run into any issues. We will als
 
 Since we're nearing the end of the semester and the completion of the search engine project, there is now an opportunity for extra credit. To receive extra credit, you can read one or more seminal computer science research paper from the list below. You will then write a short report describing how its content and concepts relate to what we've done or discussed in class. This description will take the form of a (maximum!) one-page written document in PDF format. Please include your name, a title, and a date. Reports will be submitted to Canvas at the provided links. Each report is eligible for up to one homework credit, meaning you can earn three homework's worth of extra credit if you submit reports for all the papers. 
 
-Extra credit reports must be submitted by the last day of lecture: Thursday, May 10 at 11:59pm.
+Extra credit reports must be submitted by the last day of lecture: Friday, May 11 at 11:59pm.
 
 - **[Solution of a Problem in Concurrent Programming Control](https://dl.acm.org/citation.cfm?id=365617)** - This paper first presented a solution to the mutual exclusion problem. How does it gel with what we've discussed in class? [Canvas Link](https://usfca.instructure.com/courses/1575500/assignments/6753985)
 
